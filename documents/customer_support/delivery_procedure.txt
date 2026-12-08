@@ -1,0 +1,4 @@
+Sample Home Delivery Procedure
+==============================
+
+Confirm order reference, delivery address and customer contact through the approved order system. Check picked products against the order and handle perishable goods appropriately. If delayed or unavailable, update the customer with the next action.

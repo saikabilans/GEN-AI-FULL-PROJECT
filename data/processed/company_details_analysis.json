@@ -1,0 +1,38 @@
+{
+  "source_file": "company_details.json",
+  "analysis": {
+    "document_type": "Company Details",
+    "document_title": "Company Profile and Contact Details",
+    "company_name": "FreshMart Supermarket",
+    "branch": null,
+    "date_or_period": "2018",
+    "people_mentioned": [],
+    "important_details": [
+      "Company ID: SM001",
+      "Business Type: Retail Supermarket",
+      "Head Office: Anna Nagar, Chennai, Tamil Nadu, India",
+      "Phone: +91-44-4000-1234",
+      "Email: contact@freshmart.example",
+      "GST Number: 33ABCDE1234F1Z5",
+      "Founded Year: 2018",
+      "Total Branches: 3",
+      "Branches: FreshMart Anna Nagar (BR001), FreshMart T. Nagar (BR002), FreshMart Velachery (BR003)",
+      "Note: Fictional sample company and contact details for an educational project."
+    ],
+    "amounts": [],
+    "main_summary": "The document provides company and contact details for FreshMart Supermarket, a retail supermarket founded in 2018 with three branches in Chennai, India.",
+    "strengths": [
+      "Clear structure and comprehensive contact details provided.",
+      "Includes GST registration number and specific branch identifiers."
+    ],
+    "issues": [
+      "The document is explicitly noted as a fictional sample for an educational project."
+    ],
+    "missing_information": [
+      "Specific operating hours",
+      "Names of key executives or directors",
+      "Financial figures"
+    ],
+    "reasoning_summary": "Extracted the company name, identification numbers, head office location, branch details, and founded year directly from the JSON document. Identified the document as a company profile based on the structured fields."
+  }
+}

@@ -1,0 +1,4 @@
+Information Security Quick Guide
+================================
+
+Use unique accounts and strong passwords. Do not share API keys, database passwords or OpenRouter credentials. Keep secrets in .env and exclude it from Git using .gitignore. Report suspected data exposure promptly.

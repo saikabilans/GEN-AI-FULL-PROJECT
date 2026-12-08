@@ -1,0 +1,4 @@
+Stock Reorder Guidance
+======================
+
+Use a configurable reorder threshold for each product. When available stock falls at or below the threshold, create an alert for the inventory team. Consider recent sales, supplier lead time, shelf capacity and expiry risk.

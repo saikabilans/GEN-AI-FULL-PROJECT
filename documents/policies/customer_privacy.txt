@@ -1,0 +1,4 @@
+Customer Data Privacy Guidance
+==============================
+
+Use customer information only for the supermarket workflow. Restrict access to authorised staff and avoid displaying phone numbers in general reports. Use synthetic data in this student project. Never store real passwords or payment credentials.

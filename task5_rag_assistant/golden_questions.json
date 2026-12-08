@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is FreshMart's company profile?",
+    "expected_source": "company_details.json"
+  },
+  {
+    "question": "Which employees work at FreshMart?",
+    "expected_source": "employees"
+  },
+  {
+    "question": "What products does FreshMart sell?",
+    "expected_source": "products"
+  },
+  {
+    "question": "What sales information is available?",
+    "expected_source": "sales"
+  },
+  {
+    "question": "What customer support issues are recorded?",
+    "expected_source": "support"
+  }
+]

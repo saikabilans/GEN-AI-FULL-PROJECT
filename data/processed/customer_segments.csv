@@ -1,0 +1,51 @@
+customer_id,customer_name,phone_sample,age,gender,area,membership_type,registration_date,total_orders,total_spent,average_order_value,last_purchase,days_since_last_purchase,churn_risk,customer_segment,segment_name
+1001,Customer 1001,9000001001,18,Female,Anna Nagar,Regular,2022-01-01,1,340,340.0,2026-11-01,29,1,0,Regular Customers
+1002,Customer 1002,9000001002,25,Male,T. Nagar,Silver,2022-01-24,1,210,210.0,2026-11-10,20,1,2,Occasional Customers
+1003,Customer 1003,9000001003,32,Female,Velachery,Gold,2022-02-16,1,650,650.0,2026-11-29,1,0,1,High Value Customers
+1004,Customer 1004,9000001004,39,Male,Mogappair,Platinum,2022-03-11,1,265,265.0,2026-11-18,12,0,2,Occasional Customers
+1005,Customer 1005,9000001005,46,Female,Adyar,Regular,2022-04-03,1,104,104.0,2026-11-07,23,1,0,Regular Customers
+1006,Customer 1006,9000001006,53,Male,Guindy,Silver,2022-04-26,1,115,115.0,2026-11-16,14,1,2,Occasional Customers
+1007,Customer 1007,9000001007,60,Female,Porur,Gold,2022-05-19,1,110,110.0,2026-11-05,25,1,0,Regular Customers
+1008,Customer 1008,9000001008,19,Male,Tambaram,Platinum,2022-06-11,1,510,510.0,2026-11-24,6,0,1,High Value Customers
+1009,Customer 1009,9000001009,26,Female,Anna Nagar,Regular,2022-07-04,1,109,109.0,2026-11-13,17,1,2,Occasional Customers
+1010,Customer 1010,9000001010,33,Male,T. Nagar,Silver,2022-07-27,1,104,104.0,2026-11-02,28,1,0,Regular Customers
+1011,Customer 1011,9000001011,40,Female,Velachery,Gold,2022-08-19,1,30,30.0,2026-11-11,19,1,0,Regular Customers
+1012,Customer 1012,9000001012,47,Male,Mogappair,Platinum,2022-09-11,1,210,210.0,2026-11-30,0,0,2,Occasional Customers
+1013,Customer 1013,9000001013,54,Female,Adyar,Regular,2022-10-04,1,650,650.0,2026-11-19,11,0,1,High Value Customers
+1014,Customer 1014,9000001014,61,Male,Guindy,Silver,2022-10-27,1,100,100.0,2026-11-08,22,1,0,Regular Customers
+1015,Customer 1015,9000001015,20,Female,Porur,Gold,2022-11-19,1,104,104.0,2026-11-17,13,0,2,Occasional Customers
+1016,Customer 1016,9000001016,27,Male,Tambaram,Platinum,2022-12-12,1,40,40.0,2026-11-06,24,1,0,Regular Customers
+1017,Customer 1017,9000001017,34,Female,Anna Nagar,Regular,2023-01-04,1,110,110.0,2026-11-25,5,0,2,Occasional Customers
+1018,Customer 1018,9000001018,41,Male,T. Nagar,Silver,2023-01-27,1,570,570.0,2026-11-14,16,1,1,High Value Customers
+1019,Customer 1019,9000001019,48,Female,Velachery,Gold,2023-02-19,1,109,109.0,2026-11-03,27,1,0,Regular Customers
+1020,Customer 1020,9000001020,55,Male,Mogappair,Platinum,2023-03-14,1,260,260.0,2026-11-12,18,1,0,Regular Customers
+1021,Customer 1021,9000001021,62,Female,Adyar,Regular,2023-04-06,1,30,30.0,2026-11-01,29,1,0,Regular Customers
+1022,Customer 1022,9000001022,21,Male,Guindy,Silver,2023-04-29,1,485,485.0,2026-11-20,10,0,1,High Value Customers
+1023,Customer 1023,9000001023,28,Female,Porur,Gold,2023-05-22,1,650,650.0,2026-11-09,21,1,1,High Value Customers
+1024,Customer 1024,9000001024,35,Male,Tambaram,Platinum,2023-06-14,1,100,100.0,2026-11-18,12,0,2,Occasional Customers
+1025,Customer 1025,9000001025,42,Female,Anna Nagar,Regular,2023-07-07,1,104,104.0,2026-11-07,23,1,0,Regular Customers
+1026,Customer 1026,9000001026,49,Male,T. Nagar,Silver,2023-07-30,1,40,40.0,2026-11-26,4,0,2,Occasional Customers
+1027,Customer 1027,9000001027,56,Female,Velachery,Gold,2023-08-22,1,685,685.0,2026-11-15,15,1,1,High Value Customers
+1028,Customer 1028,9000001028,63,Male,Mogappair,Platinum,2023-09-14,1,570,570.0,2026-11-04,26,1,1,High Value Customers
+1029,Customer 1029,9000001029,22,Female,Adyar,Regular,2023-10-07,1,265,265.0,2026-11-13,17,1,2,Occasional Customers
+1030,Customer 1030,9000001030,29,Male,Guindy,Silver,2023-10-30,1,260,260.0,2026-11-02,28,1,0,Regular Customers
+1031,Customer 1031,9000001031,36,Female,Porur,Gold,2023-11-22,1,340,340.0,2026-11-21,9,0,2,Occasional Customers
+1032,Customer 1032,9000001032,43,Male,Tambaram,Platinum,2023-12-15,1,485,485.0,2026-11-10,20,1,1,High Value Customers
+1033,Customer 1033,9000001033,50,Female,Anna Nagar,Regular,2024-01-07,1,490,490.0,2026-11-19,11,0,1,High Value Customers
+1034,Customer 1034,9000001034,57,Male,T. Nagar,Silver,2024-01-30,1,100,100.0,2026-11-08,22,1,0,Regular Customers
+1035,Customer 1035,9000001035,64,Female,Velachery,Gold,2024-02-22,1,150,150.0,2026-11-27,3,0,2,Occasional Customers
+1036,Customer 1036,9000001036,23,Male,Mogappair,Platinum,2024-03-16,1,40,40.0,2026-11-16,14,1,2,Occasional Customers
+1037,Customer 1037,9000001037,30,Female,Adyar,Regular,2024-04-08,1,685,685.0,2026-11-05,25,1,1,High Value Customers
+1038,Customer 1038,9000001038,37,Male,Guindy,Silver,2024-05-01,1,570,570.0,2026-11-14,16,1,1,High Value Customers
+1039,Customer 1039,9000001039,44,Female,Porur,Gold,2024-05-24,1,265,265.0,2026-11-03,27,1,0,Regular Customers
+1040,Customer 1040,9000001040,51,Male,Tambaram,Platinum,2024-06-16,1,104,104.0,2026-11-22,8,0,2,Occasional Customers
+1041,Customer 1041,9000001041,58,Female,Anna Nagar,Regular,2024-07-09,1,340,340.0,2026-11-11,19,1,0,Regular Customers
+1042,Customer 1042,9000001042,65,Male,T. Nagar,Silver,2024-08-01,1,210,210.0,2026-11-20,10,0,2,Occasional Customers
+1043,Customer 1043,9000001043,24,Female,Velachery,Gold,2024-08-24,1,490,490.0,2026-11-09,21,1,1,High Value Customers
+1044,Customer 1044,9000001044,31,Male,Mogappair,Platinum,2024-09-16,1,265,265.0,2026-11-28,2,0,2,Occasional Customers
+1045,Customer 1045,9000001045,38,Female,Adyar,Regular,2024-10-09,1,150,150.0,2026-11-17,13,0,2,Occasional Customers
+1046,Customer 1046,9000001046,45,Male,Guindy,Silver,2024-11-01,1,115,115.0,2026-11-06,24,1,0,Regular Customers
+1047,Customer 1047,9000001047,52,Female,Porur,Gold,2024-11-24,1,685,685.0,2026-11-15,15,1,1,High Value Customers
+1048,Customer 1048,9000001048,59,Male,Tambaram,Platinum,2024-12-17,1,510,510.0,2026-11-04,26,1,1,High Value Customers
+1049,Customer 1049,9000001049,18,Female,Anna Nagar,Regular,2025-01-09,1,265,265.0,2026-11-23,7,0,2,Occasional Customers
+1050,Customer 1050,9000001050,25,Male,T. Nagar,Silver,2025-02-01,1,104,104.0,2026-11-12,18,1,2,Occasional Customers

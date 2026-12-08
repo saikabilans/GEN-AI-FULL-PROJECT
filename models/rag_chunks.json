@@ -1,0 +1,1080 @@
+[
+  {
+    "text": "{\n  \"project\": \"FreshMart Supermarket\",\n  \"document_count\": 50,\n  \"note\": \"All content is fictional educational sample material. Policies are not legal advice or actual company policies.\",\n  \"folder_counts\": {\n    \"company\": 7,\n    \"employees\": 7,\n    \"products\": 7,\n    \"sales\": 6,\n    \"policies\": 8,\n    \"customer_support\": 8,\n    \"reports\": 7\n  }\n}",
+    "metadata": {
+      "source": "DOCUMENT_INDEX.json",
+      "source_path": "documents\\DOCUMENT_INDEX.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Branch Directory\nBR001 – FreshMart Anna Nagar, Chennai. BR002 – FreshMart T. Nagar, Chennai. BR003 – FreshMart Velachery, Chennai.\nEach branch performs sales, inventory and customer-service activities. Branch IDs connect sales and support records to the company branch list.",
+    "metadata": {
+      "source": "branch_directory.docx",
+      "source_path": "documents\\company\\branch_directory.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Company Escalation Guide\n========================\n\nCustomers may approach the service desk at the branch where they made a purchase. Record ticket ID, bill number if available, branch ID and issue summary. Escalate duplicate payments, suspected fraud, product safety issues and personal-data exposure to the branch supervisor.",
+    "metadata": {
+      "source": "company_escalation.txt",
+      "source_path": "documents\\company\\company_escalation.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Company Overview\n================\n\nFreshMart serves walk-in and online customers through three sample Chennai branches. Its project priorities are accurate billing, product availability, safe handling, clean stores and helpful customer service. Currency in sample sales data is INR.",
+    "metadata": {
+      "source": "company_overview.txt",
+      "source_path": "documents\\company\\company_overview.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nCompany Profile\nFreshMart Supermarket is a fictional retail supermarket created for this educational project. It sells groceries,\ndairy, bakery items, fruits, vegetables, snacks, beverages, personal-care and household products.\nThe sample head office is in Anna Nagar, Chennai, Tamil Nadu, India. The sample branches are BR001\nAnna Nagar, BR002 T. Nagar and BR003 Velachery. All company details and contact information are\nfictional.",
+    "metadata": {
+      "source": "company_profile.pdf",
+      "source_path": "documents\\company\\company_profile.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nCompany Values\nThe sample service values are accuracy, respect, cleanliness, product freshness, transparency and\ncustomer-first problem solving. Employees should communicate clearly, avoid unsupported promises and\nescalate safety or payment concerns.",
+    "metadata": {
+      "source": "company_values.pdf",
+      "source_path": "documents\\company\\company_values.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Organisation Structure\nThe sample organisation includes a store manager, branch supervisors, sales and billing employees, inventory associates, customer-service executives and delivery coordinators. Managers oversee operations; supervisors coordinate shifts; cashiers handle checkout; inventory staff manage stock.",
+    "metadata": {
+      "source": "organisation_structure.docx",
+      "source_path": "documents\\company\\organisation_structure.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nProject Data Dictionary\ncompany_id identifies the company; branch_id identifies a branch; employee_id identifies an employee;\ncustomer_id identifies a customer; product_id identifies a product; bill_number identifies a sale; ticket_id\nidentifies a support case. Sales records link to customers, employees, products and branches using these\nIDs.",
+    "metadata": {
+      "source": "project_data_dictionary.pdf",
+      "source_path": "documents\\company\\project_data_dictionary.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Billing Complaint Resolution Guide\nLocate the transaction using bill number. Compare quantities, unit prices, discounts and net amount. Check for duplicate charges and refer unresolved payment disputes to a supervisor. Never request a customer's PIN or full card details.",
+    "metadata": {
+      "source": "billing_complaints.docx",
+      "source_path": "documents\\customer_support\\billing_complaints.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Complaint Handling Procedure\nCapture the customer's concern, confirm product, bill number, date and branch where available. Classify issues such as billing, product quality, delivery, membership, returns, pricing or stock availability. Set priority based on impact and urgency.",
+    "metadata": {
+      "source": "complaint_handling.docx",
+      "source_path": "documents\\customer_support\\complaint_handling.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nFreshMart Customer FAQ\nHow can I get a receipt? Ask the service desk with bill details. How can I report a billing error? Provide the bill\nnumber. How can I ask about stock? Provide product name or product ID and preferred branch. For returns,\ncontact the service desk with proof of purchase.",
+    "metadata": {
+      "source": "customer_faq.pdf",
+      "source_path": "documents\\customer_support\\customer_faq.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Sample Home Delivery Procedure\n==============================\n\nConfirm order reference, delivery address and customer contact through the approved order system. Check picked products against the order and handle perishable goods appropriately. If delayed or unavailable, update the customer with the next action.",
+    "metadata": {
+      "source": "delivery_procedure.txt",
+      "source_path": "documents\\customer_support\\delivery_procedure.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Loyalty Membership Support Guide\n================================\n\nThe sample customer dataset uses Regular, Silver, Gold and Platinum labels. These are demonstration categories only; actual benefits and points balances are not defined. Do not invent points or rewards.",
+    "metadata": {
+      "source": "membership_support.txt",
+      "source_path": "documents\\customer_support\\membership_support.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nProduct Quality Complaint Guide\nRecord product ID, product name, purchase date, branch, quantity and reported issue. If the product may be\nunsafe, advise the customer not to use it and alert the supervisor. Do not return potentially contaminated\nproducts to saleable inventory.",
+    "metadata": {
+      "source": "product_quality_complaints.pdf",
+      "source_path": "documents\\customer_support\\product_quality_complaints.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nCustomer Service Desk Guide\nListen carefully, acknowledge the concern and confirm facts before offering a resolution. Record a ticket with\nticket ID, customer ID, branch, date, message, category, priority, sentiment and status. Avoid promising\noutcomes that have not been approved.",
+    "metadata": {
+      "source": "service_desk_guide.pdf",
+      "source_path": "documents\\customer_support\\service_desk_guide.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Support Ticket Status Definitions\n=================================\n\nOpen means received and awaiting action. In Progress means a staff member is investigating. Closed means resolved or formally concluded. Update status as work progresses and include a resolution note before closing.",
+    "metadata": {
+      "source": "ticket_status.txt",
+      "source_path": "documents\\customer_support\\ticket_status.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Attendance and Shift Guidance\nSample shifts are Morning, Evening and General. Employees should record start and end times using the branch attendance process. If late or absent, notify the supervisor as early as possible.",
+    "metadata": {
+      "source": "attendance_policy.docx",
+      "source_path": "documents\\employees\\attendance_policy.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nEmployee Handbook\nEmployees should act respectfully, protect customer information, maintain a clean workplace and follow\nbranch procedures. Staff should wear required identification, arrive for assigned shifts and record attendance\naccurately. This is fictional educational material, not an actual employment contract.",
+    "metadata": {
+      "source": "employee_handbook.pdf",
+      "source_path": "documents\\employees\\employee_handbook.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Employee Roles and Responsibilities\nCashiers scan products, confirm prices, collect payment and issue receipts. Inventory staff receive and replenish stock. Service-desk executives record complaints. Delivery coordinators monitor order hand-off. Supervisors coordinate staff and review escalations.",
+    "metadata": {
+      "source": "employee_roles.docx",
+      "source_path": "documents\\employees\\employee_roles.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nEmployee Training Guide\nNew employees should receive training on checkout operation, product handling, customer communication,\nprivacy, workplace safety and escalation procedures. Record employee ID, topic, completion date and\ntrainer.",
+    "metadata": {
+      "source": "employee_training.pdf",
+      "source_path": "documents\\employees\\employee_training.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Leave Request Process\n=====================\n\nSubmit leave requests to the branch supervisor with requested dates and a brief reason. The supervisor reviews staffing needs and records approval or rejection. This sample does not define statutory leave entitlements.",
+    "metadata": {
+      "source": "leave_request_process.txt",
+      "source_path": "documents\\employees\\leave_request_process.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nSalary and Payroll Data Handling\nThe employees.xlsx file contains fictional monthly salary values for project exercises. Treat payroll\ninformation as confidential. General reports should use aggregated salary information and avoid exposing\nindividual pay without an authorised reason.",
+    "metadata": {
+      "source": "salary_confidentiality.pdf",
+      "source_path": "documents\\employees\\salary_confidentiality.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Employee Workplace Safety Checklist\n===================================\n\nKeep aisles clear, clean spills promptly, store heavy goods safely and report damaged equipment. Remove suspected unsafe products from sale and alert the supervisor. For an injury or immediate hazard, follow the branch incident process.",
+    "metadata": {
+      "source": "workplace_safety.txt",
+      "source_path": "documents\\employees\\workplace_safety.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Cash Handling and Till Reconciliation\n=====================================\n\nUse the assigned till and follow the branch cash-control process. Count the opening float, record cash transactions, secure cash and reconcile at shift close. Report shortages, overages or suspected counterfeit notes to the supervisor.",
+    "metadata": {
+      "source": "cash_handling.txt",
+      "source_path": "documents\\policies\\cash_handling.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Customer Data Privacy Guidance\n==============================\n\nUse customer information only for the supermarket workflow. Restrict access to authorised staff and avoid displaying phone numbers in general reports. Use synthetic data in this student project. Never store real passwords or payment credentials.",
+    "metadata": {
+      "source": "customer_privacy.txt",
+      "source_path": "documents\\policies\\customer_privacy.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nDiscount Approval and Controls\nDiscounts must follow configured promotion rules. Staff should not create unauthorised price changes.\nRetain original price, discount amount, reason and approving role where supported.",
+    "metadata": {
+      "source": "discount_approval.pdf",
+      "source_path": "documents\\policies\\discount_approval.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Food Handling and Hygiene Rules\nEmployees handling unpackaged food should follow hand hygiene and applicable food-safety procedures. Keep products stored appropriately. Remove suspected spoiled or contaminated products from sale. This document does not replace official food-safety rules.",
+    "metadata": {
+      "source": "food_hygiene.docx",
+      "source_path": "documents\\policies\\food_hygiene.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Information Security Quick Guide\n================================\n\nUse unique accounts and strong passwords. Do not share API keys, database passwords or OpenRouter credentials. Keep secrets in .env and exclude it from Git using .gitignore. Report suspected data exposure promptly.",
+    "metadata": {
+      "source": "information_security.txt",
+      "source_path": "documents\\policies\\information_security.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Sample Product Return Procedure\nConfirm purchase details, product condition and reason. Record customer ID, bill number, product ID, quantity and return date. Do not promise a refund or exchange until authorised staff review the request.",
+    "metadata": {
+      "source": "return_procedure.docx",
+      "source_path": "documents\\policies\\return_procedure.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nSample Refund Policy\nThis is a fictional project policy for document retrieval. A customer requesting a refund should present a\nreceipt or other proof of purchase. Record bill number, product, reason and requested resolution. Refer\nuncertain, high-value, damaged or safety-related cases to a supervisor. This is not a real legal policy.",
+    "metadata": {
+      "source": "sample_refund_policy.pdf",
+      "source_path": "documents\\policies\\sample_refund_policy.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nStore Safety and Incident Reporting\nKeep aisles and emergency exits clear. Clean spills promptly and place warning signs. Store heavy products\nsecurely and report damaged shelving or electrical equipment. Record incident date, branch, location,\ndescription and action taken.",
+    "metadata": {
+      "source": "store_safety.pdf",
+      "source_path": "documents\\policies\\store_safety.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nExpiry Date and Freshness Guidance\nCheck expiry or best-before dates during receiving, shelf replenishment and routine inspections. Remove\nexpired, damaged or unsafe products from sale and record product ID, quantity, branch and reason.",
+    "metadata": {
+      "source": "expiry_and_freshness.pdf",
+      "source_path": "documents\\products\\expiry_and_freshness.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Inventory Handling Procedure\nWhen stock arrives, compare delivered quantities with the purchase document and inspect packaging. Record damaged or missing goods and notify the inventory supervisor. Update stock after receiving, sales, returns, write-offs and stock counts.",
+    "metadata": {
+      "source": "inventory_handling.docx",
+      "source_path": "documents\\products\\inventory_handling.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nProduct Catalogue Guide\nThe sample catalogue covers groceries, dairy, bakery, fruits, vegetables, snacks, beverages, personal care\nand household goods. Each item has a product ID, name, category, brand, purchase price, selling price,\nstock quantity and expiry date where applicable.",
+    "metadata": {
+      "source": "product_catalogue.pdf",
+      "source_path": "documents\\products\\product_catalogue.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Product Category Reference\nGroceries include rice, oil and flour. Dairy includes milk, eggs and cheese. Bakery includes bread. Produce includes fruits and vegetables. Other categories include snacks, beverages, personal care and household goods.",
+    "metadata": {
+      "source": "product_categories.docx",
+      "source_path": "documents\\products\\product_categories.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "product_id, product_name, category, brand, selling_price_inr, stock_quantity\nP001, Rice 5kg, Groceries, DailyHarvest, 340, 120\nP002, Sunflower Oil 1L, Groceries, GoldDrop, 145, 85\nP003, Milk 1L, Dairy, Aavin, 52, 60\nP004, Bread 400g, Bakery, FreshBake, 45, 40\nP005, Eggs 12-pack, Dairy, FarmFresh, 90, 55",
+    "metadata": {
+      "source": "product_prices.csv",
+      "source_path": "documents\\products\\product_prices.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Product Quality Inspection Checklist\n====================================\n\nInspect seals, packaging, visible damage, leakage, contamination, labelling and date markings. Keep questionable goods separate from saleable stock until reviewed. Record inspection date, branch, product, quantity affected, issue and action taken.",
+    "metadata": {
+      "source": "quality_inspection.txt",
+      "source_path": "documents\\products\\quality_inspection.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Stock Reorder Guidance\n======================\n\nUse a configurable reorder threshold for each product. When available stock falls at or below the threshold, create an alert for the inventory team. Consider recent sales, supplier lead time, shelf capacity and expiry risk.",
+    "metadata": {
+      "source": "stock_reorder_policy.txt",
+      "source_path": "documents\\products\\stock_reorder_policy.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Data Quality Report Template\nReport date: enter date. Dataset: enter name. Total records: enter count. Missing values: enter count by column. Duplicate records: enter count. Invalid values: describe. Cleaning actions: describe. Reviewer: enter reviewer.",
+    "metadata": {
+      "source": "data_quality_template.docx",
+      "source_path": "documents\\reports\\data_quality_template.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "employee_id, employee_name, department, job_role, branch_id\n2001, Saikabilan, Sales, Cashier, BR001\n2002, Sai, Sales, Billing Executive, BR002\n2003, Ken, Inventory, Stock Associate, BR003\n2004, Deepan, Customer Service, Service Desk Executive, BR001\n2005, Deepak, Sales, Cashier, BR002\n2006, Kumar, Management, Branch Supervisor, BR003",
+    "metadata": {
+      "source": "employee_directory.csv",
+      "source_path": "documents\\reports\\employee_directory.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "product_id, product_name, category, brand, selling_price_inr, stock_quantity\nP001, Rice 5kg, Groceries, DailyHarvest, 340, 120\nP002, Sunflower Oil 1L, Groceries, GoldDrop, 145, 85\nP003, Milk 1L, Dairy, Aavin, 52, 60\nP004, Bread 400g, Bakery, FreshBake, 45, 40\nP005, Eggs 12-pack, Dairy, FarmFresh, 90, 55",
+    "metadata": {
+      "source": "inventory_report.csv",
+      "source_path": "documents\\reports\\inventory_report.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Monthly Operations Summary Template\n===================================\n\nComplete this report after analytics. Include net sales, transaction count, average bill value, best-selling products, branch comparison, low-stock alerts and open support tickets. Calculate all figures from the current project datasets.",
+    "metadata": {
+      "source": "monthly_operations_template.txt",
+      "source_path": "documents\\reports\\monthly_operations_template.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nFreshMart Reporting Guide\nUseful reports include daily sales by branch, sales by category, payment totals, low-stock products, expiry\nalerts, ticket volumes and employee headcount. Reports should state the period, currency, source and\nlimitations. Protect personal and salary information.",
+    "metadata": {
+      "source": "reporting_guide.pdf",
+      "source_path": "documents\\reports\\reporting_guide.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nSales KPI Definitions\nNet sales means gross sales less discounts in the sample dataset. Transaction count means the number of\nunique bill numbers. Average bill value means net sales divided by transaction count. Units sold means the\nsum of item quantities.",
+    "metadata": {
+      "source": "sales_kpi_definitions.pdf",
+      "source_path": "documents\\reports\\sales_kpi_definitions.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "ticket_id, customer_id, branch_id, created_date, category, priority, status\n7001, 1001, BR001, 2026-11-21, Product Quality, Medium, Open\n7002, 1002, BR002, 2026-11-22, Billing, High, In Progress\n7003, 1003, BR003, 2026-11-23, Membership, Low, Closed",
+    "metadata": {
+      "source": "support_ticket_summary.csv",
+      "source_path": "documents\\reports\\support_ticket_summary.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Billing and Receipt Procedure\nA receipt should identify the transaction, date, branch, items, quantities, unit prices, discounts and final amount. For a billing complaint, verify the bill number and item details before correcting the transaction.",
+    "metadata": {
+      "source": "billing_and_receipts.docx",
+      "source_path": "documents\\sales\\billing_and_receipts.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Daily Sales Closing Checklist\nAt shift close, review completed bills, cancelled transactions, discounts, payment totals and cash balance. Investigate mismatches and document unresolved issues. The closing report should include date, branch, transaction count, gross sales, discounts and net sales.",
+    "metadata": {
+      "source": "daily_sales_closing.docx",
+      "source_path": "documents\\sales\\daily_sales_closing.docx",
+      "file_type": "docx",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Discount Guidance\n=================\n\nApply a discount only when approved and visible in the transaction record. Confirm promotion dates, eligible products and quantity limits. Discount values in the sample dataset are for demonstration and are not evidence of a real promotion.",
+    "metadata": {
+      "source": "discount_guidance.txt",
+      "source_path": "documents\\sales\\discount_guidance.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nPayment Methods – Sample Reference\nThe sample sales dataset uses UPI, Card, Cash and Net Banking as payment method categories. These are\nillustrative values. Never store card numbers, PINs, passwords or full payment credentials in the project\ndataset.",
+    "metadata": {
+      "source": "payment_methods.pdf",
+      "source_path": "documents\\sales\\payment_methods.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "Sales Dataset Field Definitions\n===============================\n\nbill_number: transaction identifier. sale_date: transaction date. branch_id: selling branch. customer_id: linked customer. employee_id: staff member. product_id: item sold. quantity: units sold. unit_selling_price_inr: price per unit. gross_amount_inr: quantity multiplied by unit price. net_amount_inr: gross less discount.",
+    "metadata": {
+      "source": "sales_field_definitions.txt",
+      "source_path": "documents\\sales\\sales_field_definitions.txt",
+      "file_type": "txt",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "[Page 1]\nSales and Checkout Process\nAt checkout, scan each product, confirm quantity and price, apply only authorised discounts, calculate the\namount due, accept payment and issue a receipt. The sales dataset includes bill number, date, branch,\ncustomer, employee, product, quantity, unit price, discount, payment method, gross amount and net amount.",
+    "metadata": {
+      "source": "sales_process.pdf",
+      "source_path": "documents\\sales\\sales_process.pdf",
+      "file_type": "pdf",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "{\n  \"company_id\": \"SM001\",\n  \"company_name\": \"FreshMart Supermarket\",\n  \"business_type\": \"Retail Supermarket\",\n  \"head_office\": {\n    \"address\": \"Anna Nagar, Chennai, Tamil Nadu, India\",\n    \"phone\": \"+91-44-4000-1234\",\n    \"email\": \"contact@freshmart.example\"\n  },\n  \"gst_number\": \"33ABCDE1234F1Z5\",\n  \"founded_year\": 2018,\n  \"total_branches\": 3,\n  \"branches\": [\n    {\n      \"branch_id\": \"BR001\",\n      \"branch_name\": \"FreshMart Anna Nagar\",\n      \"city\": \"Chennai\"\n    },\n    {\n      \"branch_id\": \"BR002\",\n      \"branch_name\": \"FreshMart T. Nagar\",\n      \"city\": \"Chennai\"\n    },\n    {\n      \"branch_id\": \"BR003\",\n      \"branch_name\": \"FreshMart Velachery\",\n      \"city\": \"Chennai\"\n    }\n  ],\n  \"note\": \"Fictional sample company and contact details for an educational project.\"\n}",
+    "metadata": {
+      "source": "company_details.json",
+      "source_path": "data\\raw\\company_details.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "customer_id, customer_name, phone_sample, age, gender, area, membership_type, registration_date\n1001, Customer 1001, 9000001001, 18, Female, Anna Nagar, Regular, 2022-01-01\n1002, Customer 1002, 9000001002, 25, Male, T. Nagar, Silver, 2022-01-24\n1003, Customer 1003, 9000001003, 32, Female, Velachery, Gold, 2022-02-16\n1004, Customer 1004, 9000001004, 39, Male, Mogappair, Platinum, 2022-03-11\n1005, Customer 1005, 9000001005, 46, Female, Adyar, Regular, 2022-04-03\n1006, Customer 1006, 9000001006, 53, Male, Guindy, Silver, 2022-04-26\n1007, Customer 1007, 9000001007, 60, Female, Porur, Gold, 2022-05-19\n1008, Customer 1008, 9000001008, 19, Male, Tambaram, Platinum, 2022-06-11\n1009, Customer 1009, 9000001009, 26, Female, Anna Nagar, Regular, 2022-07-04",
+    "metadata": {
+      "source": "customers.csv",
+      "source_path": "data\\raw\\customers.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "1009, Customer 1009, 9000001009, 26, Female, Anna Nagar, Regular, 2022-07-04\n1010, Customer 1010, 9000001010, 33, Male, T. Nagar, Silver, 2022-07-27\n1011, Customer 1011, 9000001011, 40, Female, Velachery, Gold, 2022-08-19\n1012, Customer 1012, 9000001012, 47, Male, Mogappair, Platinum, 2022-09-11\n1013, Customer 1013, 9000001013, 54, Female, Adyar, Regular, 2022-10-04\n1014, Customer 1014, 9000001014, 61, Male, Guindy, Silver, 2022-10-27\n1015, Customer 1015, 9000001015, 20, Female, Porur, Gold, 2022-11-19\n1016, Customer 1016, 9000001016, 27, Male, Tambaram, Platinum, 2022-12-12\n1017, Customer 1017, 9000001017, 34, Female, Anna Nagar, Regular, 2023-01-04\n1018, Customer 1018, 9000001018, 41, Male, T. Nagar, Silver, 2023-01-27",
+    "metadata": {
+      "source": "customers.csv",
+      "source_path": "data\\raw\\customers.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "1018, Customer 1018, 9000001018, 41, Male, T. Nagar, Silver, 2023-01-27\n1019, Customer 1019, 9000001019, 48, Female, Velachery, Gold, 2023-02-19\n1020, Customer 1020, 9000001020, 55, Male, Mogappair, Platinum, 2023-03-14\n1021, Customer 1021, 9000001021, 62, Female, Adyar, Regular, 2023-04-06\n1022, Customer 1022, 9000001022, 21, Male, Guindy, Silver, 2023-04-29\n1023, Customer 1023, 9000001023, 28, Female, Porur, Gold, 2023-05-22\n1024, Customer 1024, 9000001024, 35, Male, Tambaram, Platinum, 2023-06-14\n1025, Customer 1025, 9000001025, 42, Female, Anna Nagar, Regular, 2023-07-07\n1026, Customer 1026, 9000001026, 49, Male, T. Nagar, Silver, 2023-07-30\n1027, Customer 1027, 9000001027, 56, Female, Velachery, Gold, 2023-08-22",
+    "metadata": {
+      "source": "customers.csv",
+      "source_path": "data\\raw\\customers.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "1027, Customer 1027, 9000001027, 56, Female, Velachery, Gold, 2023-08-22\n1028, Customer 1028, 9000001028, 63, Male, Mogappair, Platinum, 2023-09-14\n1029, Customer 1029, 9000001029, 22, Female, Adyar, Regular, 2023-10-07\n1030, Customer 1030, 9000001030, 29, Male, Guindy, Silver, 2023-10-30\n1031, Customer 1031, 9000001031, 36, Female, Porur, Gold, 2023-11-22\n1032, Customer 1032, 9000001032, 43, Male, Tambaram, Platinum, 2023-12-15\n1033, Customer 1033, 9000001033, 50, Female, Anna Nagar, Regular, 2024-01-07\n1034, Customer 1034, 9000001034, 57, Male, T. Nagar, Silver, 2024-01-30\n1035, Customer 1035, 9000001035, 64, Female, Velachery, Gold, 2024-02-22\n1036, Customer 1036, 9000001036, 23, Male, Mogappair, Platinum, 2024-03-16",
+    "metadata": {
+      "source": "customers.csv",
+      "source_path": "data\\raw\\customers.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "1036, Customer 1036, 9000001036, 23, Male, Mogappair, Platinum, 2024-03-16\n1037, Customer 1037, 9000001037, 30, Female, Adyar, Regular, 2024-04-08\n1038, Customer 1038, 9000001038, 37, Male, Guindy, Silver, 2024-05-01\n1039, Customer 1039, 9000001039, 44, Female, Porur, Gold, 2024-05-24\n1040, Customer 1040, 9000001040, 51, Male, Tambaram, Platinum, 2024-06-16\n1041, Customer 1041, 9000001041, 58, Female, Anna Nagar, Regular, 2024-07-09\n1042, Customer 1042, 9000001042, 65, Male, T. Nagar, Silver, 2024-08-01\n1043, Customer 1043, 9000001043, 24, Female, Velachery, Gold, 2024-08-24\n1044, Customer 1044, 9000001044, 31, Male, Mogappair, Platinum, 2024-09-16\n1045, Customer 1045, 9000001045, 38, Female, Adyar, Regular, 2024-10-09\n1046, Customer 1046, 9000001046, 45, Male, Guindy, Silver, 2024-11-01",
+    "metadata": {
+      "source": "customers.csv",
+      "source_path": "data\\raw\\customers.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "1046, Customer 1046, 9000001046, 45, Male, Guindy, Silver, 2024-11-01\n1047, Customer 1047, 9000001047, 52, Female, Porur, Gold, 2024-11-24\n1048, Customer 1048, 9000001048, 59, Male, Tambaram, Platinum, 2024-12-17\n1049, Customer 1049, 9000001049, 18, Female, Anna Nagar, Regular, 2025-01-09\n1050, Customer 1050, 9000001050, 25, Male, T. Nagar, Silver, 2025-02-01",
+    "metadata": {
+      "source": "customers.csv",
+      "source_path": "data\\raw\\customers.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 5
+    }
+  },
+  {
+    "text": "employee_id, employee_name, department, job_role, monthly_salary_inr, joining_date, experience, shift, branch_id\n2001, Saikabilan, Sales, Cashier, 37173, 2024-07-30, 1 years, Morning, BR001\n2002, Sai, Sales, Billing Executive, 37346, 2024-09-05, 2 years, Evening, BR002\n2003, Ken, Inventory, Stock Associate, 37519, 2024-10-12, 3 years, General, BR003\n2004, Deepan, Customer Service, Service Desk Executive, 37692, 2024-11-18, 4 years, Morning, BR001\n2005, Deepak, Management, Branch Supervisor, 37865, 2024-12-25, 5 years, Evening, BR002\n2006, Kumar, Delivery, Delivery Coordinator, 38038, 2025-01-31, 6 years, General, BR003\n2007, Arun Kumar, Management, Store Manager, 38211, 2025-03-09, 7 years, Morning, BR001",
+    "metadata": {
+      "source": "employees.csv",
+      "source_path": "data\\raw\\employees.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "2007, Arun Kumar, Management, Store Manager, 38211, 2025-03-09, 7 years, Morning, BR001\n2008, Priya Devi, Inventory, Warehouse Assistant, 38384, 2025-04-15, 1 years, Evening, BR002\n2009, Karthik Raj, Sales, Cashier, 38557, 2025-05-22, 2 years, General, BR003\n2010, Meena S, Sales, Billing Executive, 38730, 2025-06-28, 3 years, Morning, BR001\n2011, Rahul M, Inventory, Stock Associate, 38903, 2019-01-08, 4 years, Evening, BR002\n2012, Divya R, Customer Service, Service Desk Executive, 39076, 2019-02-14, 5 years, General, BR003\n2013, Vijay Anand, Management, Branch Supervisor, 39249, 2019-03-23, 6 years, Morning, BR001\n2014, Anitha P, Delivery, Delivery Coordinator, 39422, 2019-04-29, 7 years, Evening, BR002",
+    "metadata": {
+      "source": "employees.csv",
+      "source_path": "data\\raw\\employees.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "2014, Anitha P, Delivery, Delivery Coordinator, 39422, 2019-04-29, 7 years, Evening, BR002\n2015, Sanjay Kumar, Management, Store Manager, 39595, 2019-06-05, 1 years, General, BR003\n2016, Lakshmi N, Inventory, Warehouse Assistant, 39768, 2019-07-12, 2 years, Morning, BR001\n2017, Hari Prasad, Sales, Cashier, 39941, 2019-08-18, 3 years, Evening, BR002\n2018, Nithya S, Sales, Billing Executive, 40114, 2019-09-24, 4 years, General, BR003\n2019, Gokul R, Inventory, Stock Associate, 40287, 2019-10-31, 5 years, Morning, BR001\n2020, Swetha K, Customer Service, Service Desk Executive, 40460, 2019-12-07, 6 years, Evening, BR002\n2021, Manoj T, Management, Branch Supervisor, 40633, 2020-01-13, 7 years, General, BR003",
+    "metadata": {
+      "source": "employees.csv",
+      "source_path": "data\\raw\\employees.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "2021, Manoj T, Management, Branch Supervisor, 40633, 2020-01-13, 7 years, General, BR003\n2022, Keerthana V, Delivery, Delivery Coordinator, 40806, 2020-02-19, 1 years, Morning, BR001\n2023, Praveen M, Management, Store Manager, 40979, 2020-03-27, 2 years, Evening, BR002\n2024, Aishwarya R, Inventory, Warehouse Assistant, 41152, 2020-05-03, 3 years, General, BR003\n2025, Dinesh B, Sales, Cashier, 41325, 2020-06-09, 4 years, Morning, BR001\n2026, Janani P, Sales, Billing Executive, 41498, 2020-07-16, 5 years, Evening, BR002\n2027, Surya K, Inventory, Stock Associate, 41671, 2020-08-22, 6 years, General, BR003\n2028, Mohana S, Customer Service, Service Desk Executive, 41844, 2020-09-28, 7 years, Morning, BR001",
+    "metadata": {
+      "source": "employees.csv",
+      "source_path": "data\\raw\\employees.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "2028, Mohana S, Customer Service, Service Desk Executive, 41844, 2020-09-28, 7 years, Morning, BR001\n2029, Ramesh G, Management, Branch Supervisor, 42017, 2020-11-04, 1 years, Evening, BR002\n2030, Kavitha M, Delivery, Delivery Coordinator, 42190, 2020-12-11, 2 years, General, BR003\n2031, Bala Murugan, Management, Store Manager, 42363, 2021-01-17, 3 years, Morning, BR001\n2032, Revathi N, Inventory, Warehouse Assistant, 42536, 2021-02-23, 4 years, Evening, BR002\n2033, Ashwin S, Sales, Cashier, 42709, 2021-04-01, 5 years, General, BR003\n2034, Pavithra D, Sales, Billing Executive, 42882, 2021-05-08, 6 years, Morning, BR001\n2035, Naveen R, Inventory, Stock Associate, 43055, 2021-06-14, 7 years, Evening, BR002",
+    "metadata": {
+      "source": "employees.csv",
+      "source_path": "data\\raw\\employees.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "2035, Naveen R, Inventory, Stock Associate, 43055, 2021-06-14, 7 years, Evening, BR002\n2036, Harini V, Customer Service, Service Desk Executive, 43228, 2021-07-21, 1 years, General, BR003\n2037, Suresh P, Management, Branch Supervisor, 43401, 2021-08-27, 2 years, Morning, BR001\n2038, Monisha K, Delivery, Delivery Coordinator, 43574, 2021-10-03, 3 years, Evening, BR002\n2039, Ajay Kumar, Management, Store Manager, 43747, 2021-11-09, 4 years, General, BR003\n2040, Ramya S, Inventory, Warehouse Assistant, 43920, 2021-12-16, 5 years, Morning, BR001\n2041, Vignesh T, Sales, Cashier, 44093, 2022-01-22, 6 years, Evening, BR002\n2042, Sandhiya R, Sales, Billing Executive, 44266, 2022-02-28, 7 years, General, BR003\n2043, Madhan K, Inventory, Stock Associate, 44439, 2022-04-06, 1 years, Morning, BR001",
+    "metadata": {
+      "source": "employees.csv",
+      "source_path": "data\\raw\\employees.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 5
+    }
+  },
+  {
+    "text": "2043, Madhan K, Inventory, Stock Associate, 44439, 2022-04-06, 1 years, Morning, BR001\n2044, Shalini P, Customer Service, Service Desk Executive, 44612, 2022-05-13, 2 years, Evening, BR002\n2045, Prakash N, Management, Branch Supervisor, 44785, 2022-06-19, 3 years, General, BR003\n2046, Yamini S, Delivery, Delivery Coordinator, 44958, 2022-07-26, 4 years, Morning, BR001\n2047, Naveena R, Management, Store Manager, 45131, 2022-09-01, 5 years, Evening, BR002\n2048, Sathish M, Inventory, Warehouse Assistant, 45304, 2022-10-08, 6 years, General, BR003\n2049, Bhuvana K, Sales, Cashier, 45477, 2022-11-14, 7 years, Morning, BR001\n2050, Karthika S, Sales, Billing Executive, 45650, 2022-12-21, 1 years, Evening, BR002",
+    "metadata": {
+      "source": "employees.csv",
+      "source_path": "data\\raw\\employees.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 6
+    }
+  },
+  {
+    "text": "product_id, product_name, category, brand, purchase_price_inr, selling_price_inr, stock_quantity, expiry_date\nP001, Rice 5kg, Groceries, DailyHarvest, 280, 340, 25, 2027-01-01\nP002, Sunflower Oil 1L, Groceries, GoldDrop, 110, 145, 38, 2027-01-10\nP003, Milk 1L, Dairy, Aavin, 42, 52, 51, 2027-01-19\nP004, Bread 400g, Bakery, FreshBake, 32, 45, 64, 2027-01-28\nP005, Eggs 12-pack, Dairy, FarmFresh, 68, 90, 77, 2027-02-06\nP006, Bath Soap, Personal Care, CleanCare, 28, 40, 90, 2027-02-15\nP007, Shampoo  bottle, Personal Care, Silky, 120, 165, 103, 2027-02-24\nP008, Wheat Flour 1kg, Groceries, DailyHarvest, 38, 52, 116, 2027-03-05\nP009, Apple 1kg, Fruits, FarmFresh, 100, 140, 129, 2027-03-14\nP010, Potato 1kg, Vegetables, FarmFresh, 24, 35, 142, 2027-03-23",
+    "metadata": {
+      "source": "products.csv",
+      "source_path": "data\\raw\\products.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "P010, Potato 1kg, Vegetables, FarmFresh, 24, 35, 142, 2027-03-23\nP011, Biscuits 200g, Snacks, Crispy, 22, 30, 155, 2027-04-01\nP012, Tea 250g, Beverages, MorningCup, 95, 130, 168, 2027-04-10\nP013, Toothpaste 150g, Personal Care, BrightSmile, 55, 75, 181, 2027-04-19\nP014, Orange 1kg, Fruits, FarmFresh, 70, 100, 194, 2027-04-28\nP015, Tomato 1kg, Vegetables, FarmFresh, 25, 38, 27, 2027-05-07\nP016, Coffee 100g, Beverages, MorningCup, 85, 115, 40, 2027-05-16\nP017, Detergent 1kg, Household, Sparkle, 90, 125, 53, 2027-05-25\nP018, Cheese 200g, Dairy, MilkyWay, 95, 130, 66, 2027-06-03\nP019, Chips 100g, Snacks, Crispy, 18, 25, 79, 2027-06-12\nP020, Juice 1L, Beverages, FruitSip, 65, 90, 92, 2027-06-21\nP021, Rice 5kg - Pack 2, Groceries, DailyHarvest, 280, 340, 105, 2027-06-30",
+    "metadata": {
+      "source": "products.csv",
+      "source_path": "data\\raw\\products.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "P021, Rice 5kg - Pack 2, Groceries, DailyHarvest, 280, 340, 105, 2027-06-30\nP022, Sunflower Oil 1L - Pack 2, Groceries, GoldDrop, 110, 145, 118, 2027-07-09\nP023, Milk 1L - Pack 2, Dairy, Aavin, 42, 52, 131, 2027-07-18\nP024, Bread 400g - Pack 2, Bakery, FreshBake, 32, 45, 144, 2027-07-27\nP025, Eggs 12-pack - Pack 2, Dairy, FarmFresh, 68, 90, 157, 2027-08-05\nP026, Bath Soap - Pack 2, Personal Care, CleanCare, 28, 40, 170, 2027-08-14\nP027, Shampoo  bottle - Pack 2, Personal Care, Silky, 120, 165, 183, 2027-08-23\nP028, Wheat Flour 1kg - Pack 2, Groceries, DailyHarvest, 38, 52, 196, 2027-09-01\nP029, Apple 1kg - Pack 2, Fruits, FarmFresh, 100, 140, 29, 2027-09-10\nP030, Potato 1kg - Pack 2, Vegetables, FarmFresh, 24, 35, 42, 2027-09-19",
+    "metadata": {
+      "source": "products.csv",
+      "source_path": "data\\raw\\products.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "P030, Potato 1kg - Pack 2, Vegetables, FarmFresh, 24, 35, 42, 2027-09-19\nP031, Biscuits 200g - Pack 2, Snacks, Crispy, 22, 30, 55, 2027-09-28\nP032, Tea 250g - Pack 2, Beverages, MorningCup, 95, 130, 68, 2027-10-07\nP033, Toothpaste 150g - Pack 2, Personal Care, BrightSmile, 55, 75, 81, 2027-10-16\nP034, Orange 1kg - Pack 2, Fruits, FarmFresh, 70, 100, 94, 2027-10-25\nP035, Tomato 1kg - Pack 2, Vegetables, FarmFresh, 25, 38, 107, 2027-11-03\nP036, Coffee 100g - Pack 2, Beverages, MorningCup, 85, 115, 120, 2027-11-12\nP037, Detergent 1kg - Pack 2, Household, Sparkle, 90, 125, 133, 2027-11-21\nP038, Cheese 200g - Pack 2, Dairy, MilkyWay, 95, 130, 146, 2027-11-30\nP039, Chips 100g - Pack 2, Snacks, Crispy, 18, 25, 159, 2027-12-09\nP040, Juice 1L - Pack 2, Beverages, FruitSip, 65, 90, 172, 2027-12-18",
+    "metadata": {
+      "source": "products.csv",
+      "source_path": "data\\raw\\products.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "P040, Juice 1L - Pack 2, Beverages, FruitSip, 65, 90, 172, 2027-12-18\nP041, Rice 5kg - Pack 3, Groceries, DailyHarvest, 280, 340, 185, 2027-12-27\nP042, Sunflower Oil 1L - Pack 3, Groceries, GoldDrop, 110, 145, 198, 2028-01-05\nP043, Milk 1L - Pack 3, Dairy, Aavin, 42, 52, 31, 2028-01-14\nP044, Bread 400g - Pack 3, Bakery, FreshBake, 32, 45, 44, 2028-01-23\nP045, Eggs 12-pack - Pack 3, Dairy, FarmFresh, 68, 90, 57, 2028-02-01\nP046, Bath Soap - Pack 3, Personal Care, CleanCare, 28, 40, 70, 2028-02-10\nP047, Shampoo  bottle - Pack 3, Personal Care, Silky, 120, 165, 83, 2028-02-19\nP048, Wheat Flour 1kg - Pack 3, Groceries, DailyHarvest, 38, 52, 96, 2028-02-28\nP049, Apple 1kg - Pack 3, Fruits, FarmFresh, 100, 140, 109, 2028-03-08",
+    "metadata": {
+      "source": "products.csv",
+      "source_path": "data\\raw\\products.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "P049, Apple 1kg - Pack 3, Fruits, FarmFresh, 100, 140, 109, 2028-03-08\nP050, Potato 1kg - Pack 3, Vegetables, FarmFresh, 24, 35, 122, 2028-03-17",
+    "metadata": {
+      "source": "products.csv",
+      "source_path": "data\\raw\\products.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 5
+    }
+  },
+  {
+    "text": "bill_number, sale_date, branch_id, customer_id, employee_id, product_id, quantity, unit_selling_price_inr, discount_inr, payment_method, gross_amount_inr, net_amount_inr\n5001, 2026-11-01, BR001, 1001, 2001, P001, 1, 340, 0, UPI, 340, 340\n5002, 2026-11-02, BR002, 1010, 2008, P008, 2, 52, 0, Card, 104, 104\n5003, 2026-11-03, BR003, 1019, 2015, P015, 3, 38, 5, Cash, 114, 109\n5004, 2026-11-04, BR001, 1028, 2022, P022, 4, 145, 10, Net Banking, 580, 570\n5005, 2026-11-05, BR002, 1037, 2029, P029, 5, 140, 15, UPI, 700, 685\n5006, 2026-11-06, BR003, 1046, 2036, P036, 1, 115, 0, Card, 115, 115\n5007, 2026-11-07, BR001, 1005, 2043, P043, 2, 52, 0, Cash, 104, 104\n5008, 2026-11-08, BR002, 1014, 2050, P050, 3, 35, 5, Net Banking, 105, 100\n5009, 2026-11-09, BR003, 1023, 2007, P007, 4, 165, 10, UPI, 660, 650",
+    "metadata": {
+      "source": "sales.csv",
+      "source_path": "data\\raw\\sales.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "5009, 2026-11-09, BR003, 1023, 2007, P007, 4, 165, 10, UPI, 660, 650\n5010, 2026-11-10, BR001, 1032, 2014, P014, 5, 100, 15, Card, 500, 485\n5011, 2026-11-11, BR002, 1041, 2021, P021, 1, 340, 0, Cash, 340, 340\n5012, 2026-11-12, BR003, 1050, 2028, P028, 2, 52, 0, Net Banking, 104, 104\n5013, 2026-11-13, BR001, 1009, 2035, P035, 3, 38, 5, UPI, 114, 109\n5014, 2026-11-14, BR002, 1018, 2042, P042, 4, 145, 10, Card, 580, 570\n5015, 2026-11-15, BR003, 1027, 2049, P049, 5, 140, 15, Cash, 700, 685\n5016, 2026-11-16, BR001, 1036, 2006, P006, 1, 40, 0, Net Banking, 40, 40\n5017, 2026-11-17, BR002, 1045, 2013, P013, 2, 75, 0, UPI, 150, 150\n5018, 2026-11-18, BR003, 1004, 2020, P020, 3, 90, 5, Card, 270, 265\n5019, 2026-11-19, BR001, 1013, 2027, P027, 4, 165, 10, Cash, 660, 650",
+    "metadata": {
+      "source": "sales.csv",
+      "source_path": "data\\raw\\sales.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "5019, 2026-11-19, BR001, 1013, 2027, P027, 4, 165, 10, Cash, 660, 650\n5020, 2026-11-20, BR002, 1022, 2034, P034, 5, 100, 15, Net Banking, 500, 485\n5021, 2026-11-21, BR003, 1031, 2041, P041, 1, 340, 0, UPI, 340, 340\n5022, 2026-11-22, BR001, 1040, 2048, P048, 2, 52, 0, Card, 104, 104\n5023, 2026-11-23, BR002, 1049, 2005, P005, 3, 90, 5, Cash, 270, 265\n5024, 2026-11-24, BR003, 1008, 2012, P012, 4, 130, 10, Net Banking, 520, 510\n5025, 2026-11-25, BR001, 1017, 2019, P019, 5, 25, 15, UPI, 125, 110\n5026, 2026-11-26, BR002, 1026, 2026, P026, 1, 40, 0, Card, 40, 40\n5027, 2026-11-27, BR003, 1035, 2033, P033, 2, 75, 0, Cash, 150, 150\n5028, 2026-11-28, BR001, 1044, 2040, P040, 3, 90, 5, Net Banking, 270, 265\n5029, 2026-11-29, BR002, 1003, 2047, P047, 4, 165, 10, UPI, 660, 650",
+    "metadata": {
+      "source": "sales.csv",
+      "source_path": "data\\raw\\sales.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "5029, 2026-11-29, BR002, 1003, 2047, P047, 4, 165, 10, UPI, 660, 650\n5030, 2026-11-30, BR003, 1012, 2004, P004, 5, 45, 15, Card, 225, 210\n5031, 2026-11-01, BR001, 1021, 2011, P011, 1, 30, 0, Cash, 30, 30\n5032, 2026-11-02, BR002, 1030, 2018, P018, 2, 130, 0, Net Banking, 260, 260\n5033, 2026-11-03, BR003, 1039, 2025, P025, 3, 90, 5, UPI, 270, 265\n5034, 2026-11-04, BR001, 1048, 2032, P032, 4, 130, 10, Card, 520, 510\n5035, 2026-11-05, BR002, 1007, 2039, P039, 5, 25, 15, Cash, 125, 110\n5036, 2026-11-06, BR003, 1016, 2046, P046, 1, 40, 0, Net Banking, 40, 40\n5037, 2026-11-07, BR001, 1025, 2003, P003, 2, 52, 0, UPI, 104, 104\n5038, 2026-11-08, BR002, 1034, 2010, P010, 3, 35, 5, Card, 105, 100\n5039, 2026-11-09, BR003, 1043, 2017, P017, 4, 125, 10, Cash, 500, 490",
+    "metadata": {
+      "source": "sales.csv",
+      "source_path": "data\\raw\\sales.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "5039, 2026-11-09, BR003, 1043, 2017, P017, 4, 125, 10, Cash, 500, 490\n5040, 2026-11-10, BR001, 1002, 2024, P024, 5, 45, 15, Net Banking, 225, 210\n5041, 2026-11-11, BR002, 1011, 2031, P031, 1, 30, 0, UPI, 30, 30\n5042, 2026-11-12, BR003, 1020, 2038, P038, 2, 130, 0, Card, 260, 260\n5043, 2026-11-13, BR001, 1029, 2045, P045, 3, 90, 5, Cash, 270, 265\n5044, 2026-11-14, BR002, 1038, 2002, P002, 4, 145, 10, Net Banking, 580, 570\n5045, 2026-11-15, BR003, 1047, 2009, P009, 5, 140, 15, UPI, 700, 685\n5046, 2026-11-16, BR001, 1006, 2016, P016, 1, 115, 0, Card, 115, 115\n5047, 2026-11-17, BR002, 1015, 2023, P023, 2, 52, 0, Cash, 104, 104\n5048, 2026-11-18, BR003, 1024, 2030, P030, 3, 35, 5, Net Banking, 105, 100\n5049, 2026-11-19, BR001, 1033, 2037, P037, 4, 125, 10, UPI, 500, 490",
+    "metadata": {
+      "source": "sales.csv",
+      "source_path": "data\\raw\\sales.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "5049, 2026-11-19, BR001, 1033, 2037, P037, 4, 125, 10, UPI, 500, 490\n5050, 2026-11-20, BR002, 1042, 2044, P044, 5, 45, 15, Card, 225, 210",
+    "metadata": {
+      "source": "sales.csv",
+      "source_path": "data\\raw\\sales.csv",
+      "file_type": "csv",
+      "page": null,
+      "section": null,
+      "chunk_index": 5
+    }
+  },
+  {
+    "text": "[\n  {\n    \"ticket_id\": 7001,\n    \"customer_id\": 1001,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-01\",\n    \"message\": \"The product was damaged when I opened the packet.\",\n    \"category\": \"Product Quality\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7002,\n    \"customer_id\": 1006,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-02\",\n    \"message\": \"I was charged twice for the same purchase.\",\n    \"category\": \"Billing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7003,\n    \"customer_id\": 1011,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-03\",\n    \"message\": \"Please help me redeem my membership points.\",\n    \"category\": \"Membership\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 0
+    }
+  },
+  {
+    "text": "\"message\": \"Please help me redeem my membership points.\",\n    \"category\": \"Membership\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7004,\n    \"customer_id\": 1016,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-04\",\n    \"message\": \"The cashier was helpful and polite. Thank you.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7005,\n    \"customer_id\": 1021,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-05\",\n    \"message\": \"My home delivery has not arrived yet.\",\n    \"category\": \"Delivery\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7006,\n    \"customer_id\": 1026,",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 1
+    }
+  },
+  {
+    "text": "\"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7006,\n    \"customer_id\": 1026,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-06\",\n    \"message\": \"Can I return an unopened item?\",\n    \"category\": \"Returns\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7007,\n    \"customer_id\": 1031,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-07\",\n    \"message\": \"The price on the shelf was different from my bill.\",\n    \"category\": \"Pricing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7008,\n    \"customer_id\": 1036,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-08\",\n    \"message\": \"Please check whether this item is available.\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 2
+    }
+  },
+  {
+    "text": "\"created_date\": \"2026-11-08\",\n    \"message\": \"Please check whether this item is available.\",\n    \"category\": \"Stock Availability\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7009,\n    \"customer_id\": 1041,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-09\",\n    \"message\": \"The store was clean and well organised.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7010,\n    \"customer_id\": 1046,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-10\",\n    \"message\": \"I need a copy of my purchase receipt.\",\n    \"category\": \"Billing\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7011,",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 3
+    }
+  },
+  {
+    "text": "\"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7011,\n    \"customer_id\": 1001,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-11\",\n    \"message\": \"The product was damaged when I opened the packet.\",\n    \"category\": \"Product Quality\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7012,\n    \"customer_id\": 1006,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-12\",\n    \"message\": \"I was charged twice for the same purchase.\",\n    \"category\": \"Billing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7013,\n    \"customer_id\": 1011,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-13\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 4
+    }
+  },
+  {
+    "text": "},\n  {\n    \"ticket_id\": 7013,\n    \"customer_id\": 1011,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-13\",\n    \"message\": \"Please help me redeem my membership points.\",\n    \"category\": \"Membership\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7014,\n    \"customer_id\": 1016,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-14\",\n    \"message\": \"The cashier was helpful and polite. Thank you.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7015,\n    \"customer_id\": 1021,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-15\",\n    \"message\": \"My home delivery has not arrived yet.\",\n    \"category\": \"Delivery\",\n    \"priority\": \"High\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 5
+    }
+  },
+  {
+    "text": "\"message\": \"My home delivery has not arrived yet.\",\n    \"category\": \"Delivery\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7016,\n    \"customer_id\": 1026,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-16\",\n    \"message\": \"Can I return an unopened item?\",\n    \"category\": \"Returns\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7017,\n    \"customer_id\": 1031,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-17\",\n    \"message\": \"The price on the shelf was different from my bill.\",\n    \"category\": \"Pricing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7018,\n    \"customer_id\": 1036,",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 6
+    }
+  },
+  {
+    "text": "\"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7018,\n    \"customer_id\": 1036,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-18\",\n    \"message\": \"Please check whether this item is available.\",\n    \"category\": \"Stock Availability\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7019,\n    \"customer_id\": 1041,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-19\",\n    \"message\": \"The store was clean and well organised.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7020,\n    \"customer_id\": 1046,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-20\",\n    \"message\": \"I need a copy of my purchase receipt.\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 7
+    }
+  },
+  {
+    "text": "\"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-20\",\n    \"message\": \"I need a copy of my purchase receipt.\",\n    \"category\": \"Billing\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7021,\n    \"customer_id\": 1001,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-21\",\n    \"message\": \"The product was damaged when I opened the packet.\",\n    \"category\": \"Product Quality\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7022,\n    \"customer_id\": 1006,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-22\",\n    \"message\": \"I was charged twice for the same purchase.\",\n    \"category\": \"Billing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Open\"",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 8
+    }
+  },
+  {
+    "text": "\"category\": \"Billing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7023,\n    \"customer_id\": 1011,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-23\",\n    \"message\": \"Please help me redeem my membership points.\",\n    \"category\": \"Membership\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7024,\n    \"customer_id\": 1016,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-24\",\n    \"message\": \"The cashier was helpful and polite. Thank you.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7025,\n    \"customer_id\": 1021,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-25\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 9
+    }
+  },
+  {
+    "text": "},\n  {\n    \"ticket_id\": 7025,\n    \"customer_id\": 1021,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-25\",\n    \"message\": \"My home delivery has not arrived yet.\",\n    \"category\": \"Delivery\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7026,\n    \"customer_id\": 1026,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-26\",\n    \"message\": \"Can I return an unopened item?\",\n    \"category\": \"Returns\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7027,\n    \"customer_id\": 1031,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-27\",\n    \"message\": \"The price on the shelf was different from my bill.\",\n    \"category\": \"Pricing\",\n    \"priority\": \"High\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 10
+    }
+  },
+  {
+    "text": "\"message\": \"The price on the shelf was different from my bill.\",\n    \"category\": \"Pricing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7028,\n    \"customer_id\": 1036,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-28\",\n    \"message\": \"Please check whether this item is available.\",\n    \"category\": \"Stock Availability\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7029,\n    \"customer_id\": 1041,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-29\",\n    \"message\": \"The store was clean and well organised.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7030,",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 11
+    }
+  },
+  {
+    "text": "\"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7030,\n    \"customer_id\": 1046,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-30\",\n    \"message\": \"I need a copy of my purchase receipt.\",\n    \"category\": \"Billing\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7031,\n    \"customer_id\": 1001,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-01\",\n    \"message\": \"The product was damaged when I opened the packet.\",\n    \"category\": \"Product Quality\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7032,\n    \"customer_id\": 1006,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-02\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 12
+    }
+  },
+  {
+    "text": "},\n  {\n    \"ticket_id\": 7032,\n    \"customer_id\": 1006,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-02\",\n    \"message\": \"I was charged twice for the same purchase.\",\n    \"category\": \"Billing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7033,\n    \"customer_id\": 1011,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-03\",\n    \"message\": \"Please help me redeem my membership points.\",\n    \"category\": \"Membership\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7034,\n    \"customer_id\": 1016,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-04\",\n    \"message\": \"The cashier was helpful and polite. Thank you.\",\n    \"category\": \"Feedback\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 13
+    }
+  },
+  {
+    "text": "\"message\": \"The cashier was helpful and polite. Thank you.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7035,\n    \"customer_id\": 1021,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-05\",\n    \"message\": \"My home delivery has not arrived yet.\",\n    \"category\": \"Delivery\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7036,\n    \"customer_id\": 1026,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-06\",\n    \"message\": \"Can I return an unopened item?\",\n    \"category\": \"Returns\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7037,\n    \"customer_id\": 1031,",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 14
+    }
+  },
+  {
+    "text": "\"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7037,\n    \"customer_id\": 1031,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-07\",\n    \"message\": \"The price on the shelf was different from my bill.\",\n    \"category\": \"Pricing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7038,\n    \"customer_id\": 1036,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-08\",\n    \"message\": \"Please check whether this item is available.\",\n    \"category\": \"Stock Availability\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7039,\n    \"customer_id\": 1041,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-09\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 15
+    }
+  },
+  {
+    "text": "},\n  {\n    \"ticket_id\": 7039,\n    \"customer_id\": 1041,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-09\",\n    \"message\": \"The store was clean and well organised.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7040,\n    \"customer_id\": 1046,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-10\",\n    \"message\": \"I need a copy of my purchase receipt.\",\n    \"category\": \"Billing\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7041,\n    \"customer_id\": 1001,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-11\",\n    \"message\": \"The product was damaged when I opened the packet.\",\n    \"category\": \"Product Quality\",\n    \"priority\": \"Medium\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 16
+    }
+  },
+  {
+    "text": "\"category\": \"Product Quality\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7042,\n    \"customer_id\": 1006,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-12\",\n    \"message\": \"I was charged twice for the same purchase.\",\n    \"category\": \"Billing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7043,\n    \"customer_id\": 1011,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-13\",\n    \"message\": \"Please help me redeem my membership points.\",\n    \"category\": \"Membership\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7044,\n    \"customer_id\": 1016,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-14\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 17
+    }
+  },
+  {
+    "text": "},\n  {\n    \"ticket_id\": 7044,\n    \"customer_id\": 1016,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-14\",\n    \"message\": \"The cashier was helpful and polite. Thank you.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7045,\n    \"customer_id\": 1021,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-15\",\n    \"message\": \"My home delivery has not arrived yet.\",\n    \"category\": \"Delivery\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7046,\n    \"customer_id\": 1026,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-16\",\n    \"message\": \"Can I return an unopened item?\",\n    \"category\": \"Returns\",\n    \"priority\": \"Medium\",",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 18
+    }
+  },
+  {
+    "text": "\"message\": \"Can I return an unopened item?\",\n    \"category\": \"Returns\",\n    \"priority\": \"Medium\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7047,\n    \"customer_id\": 1031,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-17\",\n    \"message\": \"The price on the shelf was different from my bill.\",\n    \"category\": \"Pricing\",\n    \"priority\": \"High\",\n    \"sentiment\": \"Negative\",\n    \"status\": \"In Progress\"\n  },\n  {\n    \"ticket_id\": 7048,\n    \"customer_id\": 1036,\n    \"branch_id\": \"BR003\",\n    \"created_date\": \"2026-11-18\",\n    \"message\": \"Please check whether this item is available.\",\n    \"category\": \"Stock Availability\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7049,\n    \"customer_id\": 1041,",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 19
+    }
+  },
+  {
+    "text": "\"sentiment\": \"Neutral\",\n    \"status\": \"Closed\"\n  },\n  {\n    \"ticket_id\": 7049,\n    \"customer_id\": 1041,\n    \"branch_id\": \"BR001\",\n    \"created_date\": \"2026-11-19\",\n    \"message\": \"The store was clean and well organised.\",\n    \"category\": \"Feedback\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Positive\",\n    \"status\": \"Open\"\n  },\n  {\n    \"ticket_id\": 7050,\n    \"customer_id\": 1046,\n    \"branch_id\": \"BR002\",\n    \"created_date\": \"2026-11-20\",\n    \"message\": \"I need a copy of my purchase receipt.\",\n    \"category\": \"Billing\",\n    \"priority\": \"Low\",\n    \"sentiment\": \"Neutral\",\n    \"status\": \"In Progress\"\n  }\n]",
+    "metadata": {
+      "source": "support_tickets.json",
+      "source_path": "data\\raw\\support_tickets.json",
+      "file_type": "json",
+      "page": null,
+      "section": null,
+      "chunk_index": 20
+    }
+  }
+]

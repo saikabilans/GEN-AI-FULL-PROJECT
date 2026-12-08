@@ -1,0 +1,14 @@
+{
+  "project": "FreshMart Supermarket",
+  "document_count": 50,
+  "note": "All content is fictional educational sample material. Policies are not legal advice or actual company policies.",
+  "folder_counts": {
+    "company": 7,
+    "employees": 7,
+    "products": 7,
+    "sales": 6,
+    "policies": 8,
+    "customer_support": 8,
+    "reports": 7
+  }
+}

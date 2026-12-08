@@ -1,0 +1,4 @@
+ticket_id,customer_id,branch_id,created_date,category,priority,status
+7001,1001,BR001,2026-11-21,Product Quality,Medium,Open
+7002,1002,BR002,2026-11-22,Billing,High,In Progress
+7003,1003,BR003,2026-11-23,Membership,Low,Closed

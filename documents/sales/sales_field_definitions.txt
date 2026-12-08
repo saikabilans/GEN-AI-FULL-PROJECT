@@ -1,0 +1,4 @@
+Sales Dataset Field Definitions
+===============================
+
+bill_number: transaction identifier. sale_date: transaction date. branch_id: selling branch. customer_id: linked customer. employee_id: staff member. product_id: item sold. quantity: units sold. unit_selling_price_inr: price per unit. gross_amount_inr: quantity multiplied by unit price. net_amount_inr: gross less discount.

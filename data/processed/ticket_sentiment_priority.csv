@@ -1,0 +1,51 @@
+ticket_id,customer_id,branch_id,created_date,message,category,priority,sentiment,status,ticket_text,analysis_method
+7001,1001,BR001,2026-11-01,The product was damaged when I opened the packet.,Product Quality,High,Negative,Open,The product was damaged when I opened the packet.,Explainable keyword baseline
+7002,1006,BR002,2026-11-02,I was charged twice for the same purchase.,Billing,High,Neutral,In Progress,I was charged twice for the same purchase.,Explainable keyword baseline
+7003,1011,BR003,2026-11-03,Please help me redeem my membership points.,Membership,Medium,Neutral,Closed,Please help me redeem my membership points.,Explainable keyword baseline
+7004,1016,BR001,2026-11-04,The cashier was helpful and polite. Thank you.,Feedback,Medium,Positive,Open,The cashier was helpful and polite. Thank you.,Explainable keyword baseline
+7005,1021,BR002,2026-11-05,My home delivery has not arrived yet.,Delivery,Low,Neutral,In Progress,My home delivery has not arrived yet.,Explainable keyword baseline
+7006,1026,BR003,2026-11-06,Can I return an unopened item?,Returns,Low,Neutral,Closed,Can I return an unopened item?,Explainable keyword baseline
+7007,1031,BR001,2026-11-07,The price on the shelf was different from my bill.,Pricing,Low,Neutral,Open,The price on the shelf was different from my bill.,Explainable keyword baseline
+7008,1036,BR002,2026-11-08,Please check whether this item is available.,Stock Availability,Medium,Neutral,In Progress,Please check whether this item is available.,Explainable keyword baseline
+7009,1041,BR003,2026-11-09,The store was clean and well organised.,Feedback,Low,Neutral,Closed,The store was clean and well organised.,Explainable keyword baseline
+7010,1046,BR001,2026-11-10,I need a copy of my purchase receipt.,Billing,Low,Neutral,Open,I need a copy of my purchase receipt.,Explainable keyword baseline
+7011,1001,BR002,2026-11-11,The product was damaged when I opened the packet.,Product Quality,High,Negative,In Progress,The product was damaged when I opened the packet.,Explainable keyword baseline
+7012,1006,BR003,2026-11-12,I was charged twice for the same purchase.,Billing,High,Neutral,Closed,I was charged twice for the same purchase.,Explainable keyword baseline
+7013,1011,BR001,2026-11-13,Please help me redeem my membership points.,Membership,Medium,Neutral,Open,Please help me redeem my membership points.,Explainable keyword baseline
+7014,1016,BR002,2026-11-14,The cashier was helpful and polite. Thank you.,Feedback,Medium,Positive,In Progress,The cashier was helpful and polite. Thank you.,Explainable keyword baseline
+7015,1021,BR003,2026-11-15,My home delivery has not arrived yet.,Delivery,Low,Neutral,Closed,My home delivery has not arrived yet.,Explainable keyword baseline
+7016,1026,BR001,2026-11-16,Can I return an unopened item?,Returns,Low,Neutral,Open,Can I return an unopened item?,Explainable keyword baseline
+7017,1031,BR002,2026-11-17,The price on the shelf was different from my bill.,Pricing,Low,Neutral,In Progress,The price on the shelf was different from my bill.,Explainable keyword baseline
+7018,1036,BR003,2026-11-18,Please check whether this item is available.,Stock Availability,Medium,Neutral,Closed,Please check whether this item is available.,Explainable keyword baseline
+7019,1041,BR001,2026-11-19,The store was clean and well organised.,Feedback,Low,Neutral,Open,The store was clean and well organised.,Explainable keyword baseline
+7020,1046,BR002,2026-11-20,I need a copy of my purchase receipt.,Billing,Low,Neutral,In Progress,I need a copy of my purchase receipt.,Explainable keyword baseline
+7021,1001,BR003,2026-11-21,The product was damaged when I opened the packet.,Product Quality,High,Negative,Closed,The product was damaged when I opened the packet.,Explainable keyword baseline
+7022,1006,BR001,2026-11-22,I was charged twice for the same purchase.,Billing,High,Neutral,Open,I was charged twice for the same purchase.,Explainable keyword baseline
+7023,1011,BR002,2026-11-23,Please help me redeem my membership points.,Membership,Medium,Neutral,In Progress,Please help me redeem my membership points.,Explainable keyword baseline
+7024,1016,BR003,2026-11-24,The cashier was helpful and polite. Thank you.,Feedback,Medium,Positive,Closed,The cashier was helpful and polite. Thank you.,Explainable keyword baseline
+7025,1021,BR001,2026-11-25,My home delivery has not arrived yet.,Delivery,Low,Neutral,Open,My home delivery has not arrived yet.,Explainable keyword baseline
+7026,1026,BR002,2026-11-26,Can I return an unopened item?,Returns,Low,Neutral,In Progress,Can I return an unopened item?,Explainable keyword baseline
+7027,1031,BR003,2026-11-27,The price on the shelf was different from my bill.,Pricing,Low,Neutral,Closed,The price on the shelf was different from my bill.,Explainable keyword baseline
+7028,1036,BR001,2026-11-28,Please check whether this item is available.,Stock Availability,Medium,Neutral,Open,Please check whether this item is available.,Explainable keyword baseline
+7029,1041,BR002,2026-11-29,The store was clean and well organised.,Feedback,Low,Neutral,In Progress,The store was clean and well organised.,Explainable keyword baseline
+7030,1046,BR003,2026-11-30,I need a copy of my purchase receipt.,Billing,Low,Neutral,Closed,I need a copy of my purchase receipt.,Explainable keyword baseline
+7031,1001,BR001,2026-11-01,The product was damaged when I opened the packet.,Product Quality,High,Negative,Open,The product was damaged when I opened the packet.,Explainable keyword baseline
+7032,1006,BR002,2026-11-02,I was charged twice for the same purchase.,Billing,High,Neutral,In Progress,I was charged twice for the same purchase.,Explainable keyword baseline
+7033,1011,BR003,2026-11-03,Please help me redeem my membership points.,Membership,Medium,Neutral,Closed,Please help me redeem my membership points.,Explainable keyword baseline
+7034,1016,BR001,2026-11-04,The cashier was helpful and polite. Thank you.,Feedback,Medium,Positive,Open,The cashier was helpful and polite. Thank you.,Explainable keyword baseline
+7035,1021,BR002,2026-11-05,My home delivery has not arrived yet.,Delivery,Low,Neutral,In Progress,My home delivery has not arrived yet.,Explainable keyword baseline
+7036,1026,BR003,2026-11-06,Can I return an unopened item?,Returns,Low,Neutral,Closed,Can I return an unopened item?,Explainable keyword baseline
+7037,1031,BR001,2026-11-07,The price on the shelf was different from my bill.,Pricing,Low,Neutral,Open,The price on the shelf was different from my bill.,Explainable keyword baseline
+7038,1036,BR002,2026-11-08,Please check whether this item is available.,Stock Availability,Medium,Neutral,In Progress,Please check whether this item is available.,Explainable keyword baseline
+7039,1041,BR003,2026-11-09,The store was clean and well organised.,Feedback,Low,Neutral,Closed,The store was clean and well organised.,Explainable keyword baseline
+7040,1046,BR001,2026-11-10,I need a copy of my purchase receipt.,Billing,Low,Neutral,Open,I need a copy of my purchase receipt.,Explainable keyword baseline
+7041,1001,BR002,2026-11-11,The product was damaged when I opened the packet.,Product Quality,High,Negative,In Progress,The product was damaged when I opened the packet.,Explainable keyword baseline
+7042,1006,BR003,2026-11-12,I was charged twice for the same purchase.,Billing,High,Neutral,Closed,I was charged twice for the same purchase.,Explainable keyword baseline
+7043,1011,BR001,2026-11-13,Please help me redeem my membership points.,Membership,Medium,Neutral,Open,Please help me redeem my membership points.,Explainable keyword baseline
+7044,1016,BR002,2026-11-14,The cashier was helpful and polite. Thank you.,Feedback,Medium,Positive,In Progress,The cashier was helpful and polite. Thank you.,Explainable keyword baseline
+7045,1021,BR003,2026-11-15,My home delivery has not arrived yet.,Delivery,Low,Neutral,Closed,My home delivery has not arrived yet.,Explainable keyword baseline
+7046,1026,BR001,2026-11-16,Can I return an unopened item?,Returns,Low,Neutral,Open,Can I return an unopened item?,Explainable keyword baseline
+7047,1031,BR002,2026-11-17,The price on the shelf was different from my bill.,Pricing,Low,Neutral,In Progress,The price on the shelf was different from my bill.,Explainable keyword baseline
+7048,1036,BR003,2026-11-18,Please check whether this item is available.,Stock Availability,Medium,Neutral,Closed,Please check whether this item is available.,Explainable keyword baseline
+7049,1041,BR001,2026-11-19,The store was clean and well organised.,Feedback,Low,Neutral,Open,The store was clean and well organised.,Explainable keyword baseline
+7050,1046,BR002,2026-11-20,I need a copy of my purchase receipt.,Billing,Low,Neutral,In Progress,I need a copy of my purchase receipt.,Explainable keyword baseline

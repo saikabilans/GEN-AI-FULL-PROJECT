@@ -1,0 +1,4 @@
+Company Escalation Guide
+========================
+
+Customers may approach the service desk at the branch where they made a purchase. Record ticket ID, bill number if available, branch ID and issue summary. Escalate duplicate payments, suspected fraud, product safety issues and personal-data exposure to the branch supervisor.

@@ -1,0 +1,4 @@
+Loyalty Membership Support Guide
+================================
+
+The sample customer dataset uses Regular, Silver, Gold and Platinum labels. These are demonstration categories only; actual benefits and points balances are not defined. Do not invent points or rewards.

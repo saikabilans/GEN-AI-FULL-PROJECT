@@ -1,0 +1,6 @@
+product_id,product_name,category,brand,selling_price_inr,stock_quantity
+P001,Rice 5kg,Groceries,DailyHarvest,340,120
+P002,Sunflower Oil 1L,Groceries,GoldDrop,145,85
+P003,Milk 1L,Dairy,Aavin,52,60
+P004,Bread 400g,Bakery,FreshBake,45,40
+P005,Eggs 12-pack,Dairy,FarmFresh,90,55

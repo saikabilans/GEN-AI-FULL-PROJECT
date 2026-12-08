@@ -1,0 +1,51 @@
+ticket_id,customer_id,branch_id,created_date,message,category,priority,sentiment,status
+7001,1001,BR001,2026-11-01,The product was damaged when I opened the packet.,Product Quality,Medium,Negative,Open
+7002,1006,BR002,2026-11-02,I was charged twice for the same purchase.,Billing,High,Negative,In Progress
+7003,1011,BR003,2026-11-03,Please help me redeem my membership points.,Membership,Low,Neutral,Closed
+7004,1016,BR001,2026-11-04,The cashier was helpful and polite. Thank you.,Feedback,Low,Positive,Open
+7005,1021,BR002,2026-11-05,My home delivery has not arrived yet.,Delivery,High,Negative,In Progress
+7006,1026,BR003,2026-11-06,Can I return an unopened item?,Returns,Medium,Neutral,Closed
+7007,1031,BR001,2026-11-07,The price on the shelf was different from my bill.,Pricing,High,Negative,Open
+7008,1036,BR002,2026-11-08,Please check whether this item is available.,Stock Availability,Low,Neutral,In Progress
+7009,1041,BR003,2026-11-09,The store was clean and well organised.,Feedback,Low,Positive,Closed
+7010,1046,BR001,2026-11-10,I need a copy of my purchase receipt.,Billing,Low,Neutral,Open
+7011,1001,BR002,2026-11-11,The product was damaged when I opened the packet.,Product Quality,Medium,Negative,In Progress
+7012,1006,BR003,2026-11-12,I was charged twice for the same purchase.,Billing,High,Negative,Closed
+7013,1011,BR001,2026-11-13,Please help me redeem my membership points.,Membership,Low,Neutral,Open
+7014,1016,BR002,2026-11-14,The cashier was helpful and polite. Thank you.,Feedback,Low,Positive,In Progress
+7015,1021,BR003,2026-11-15,My home delivery has not arrived yet.,Delivery,High,Negative,Closed
+7016,1026,BR001,2026-11-16,Can I return an unopened item?,Returns,Medium,Neutral,Open
+7017,1031,BR002,2026-11-17,The price on the shelf was different from my bill.,Pricing,High,Negative,In Progress
+7018,1036,BR003,2026-11-18,Please check whether this item is available.,Stock Availability,Low,Neutral,Closed
+7019,1041,BR001,2026-11-19,The store was clean and well organised.,Feedback,Low,Positive,Open
+7020,1046,BR002,2026-11-20,I need a copy of my purchase receipt.,Billing,Low,Neutral,In Progress
+7021,1001,BR003,2026-11-21,The product was damaged when I opened the packet.,Product Quality,Medium,Negative,Closed
+7022,1006,BR001,2026-11-22,I was charged twice for the same purchase.,Billing,High,Negative,Open
+7023,1011,BR002,2026-11-23,Please help me redeem my membership points.,Membership,Low,Neutral,In Progress
+7024,1016,BR003,2026-11-24,The cashier was helpful and polite. Thank you.,Feedback,Low,Positive,Closed
+7025,1021,BR001,2026-11-25,My home delivery has not arrived yet.,Delivery,High,Negative,Open
+7026,1026,BR002,2026-11-26,Can I return an unopened item?,Returns,Medium,Neutral,In Progress
+7027,1031,BR003,2026-11-27,The price on the shelf was different from my bill.,Pricing,High,Negative,Closed
+7028,1036,BR001,2026-11-28,Please check whether this item is available.,Stock Availability,Low,Neutral,Open
+7029,1041,BR002,2026-11-29,The store was clean and well organised.,Feedback,Low,Positive,In Progress
+7030,1046,BR003,2026-11-30,I need a copy of my purchase receipt.,Billing,Low,Neutral,Closed
+7031,1001,BR001,2026-11-01,The product was damaged when I opened the packet.,Product Quality,Medium,Negative,Open
+7032,1006,BR002,2026-11-02,I was charged twice for the same purchase.,Billing,High,Negative,In Progress
+7033,1011,BR003,2026-11-03,Please help me redeem my membership points.,Membership,Low,Neutral,Closed
+7034,1016,BR001,2026-11-04,The cashier was helpful and polite. Thank you.,Feedback,Low,Positive,Open
+7035,1021,BR002,2026-11-05,My home delivery has not arrived yet.,Delivery,High,Negative,In Progress
+7036,1026,BR003,2026-11-06,Can I return an unopened item?,Returns,Medium,Neutral,Closed
+7037,1031,BR001,2026-11-07,The price on the shelf was different from my bill.,Pricing,High,Negative,Open
+7038,1036,BR002,2026-11-08,Please check whether this item is available.,Stock Availability,Low,Neutral,In Progress
+7039,1041,BR003,2026-11-09,The store was clean and well organised.,Feedback,Low,Positive,Closed
+7040,1046,BR001,2026-11-10,I need a copy of my purchase receipt.,Billing,Low,Neutral,Open
+7041,1001,BR002,2026-11-11,The product was damaged when I opened the packet.,Product Quality,Medium,Negative,In Progress
+7042,1006,BR003,2026-11-12,I was charged twice for the same purchase.,Billing,High,Negative,Closed
+7043,1011,BR001,2026-11-13,Please help me redeem my membership points.,Membership,Low,Neutral,Open
+7044,1016,BR002,2026-11-14,The cashier was helpful and polite. Thank you.,Feedback,Low,Positive,In Progress
+7045,1021,BR003,2026-11-15,My home delivery has not arrived yet.,Delivery,High,Negative,Closed
+7046,1026,BR001,2026-11-16,Can I return an unopened item?,Returns,Medium,Neutral,Open
+7047,1031,BR002,2026-11-17,The price on the shelf was different from my bill.,Pricing,High,Negative,In Progress
+7048,1036,BR003,2026-11-18,Please check whether this item is available.,Stock Availability,Low,Neutral,Closed
+7049,1041,BR001,2026-11-19,The store was clean and well organised.,Feedback,Low,Positive,Open
+7050,1046,BR002,2026-11-20,I need a copy of my purchase receipt.,Billing,Low,Neutral,In Progress

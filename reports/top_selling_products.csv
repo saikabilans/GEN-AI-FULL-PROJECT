@@ -1,0 +1,51 @@
+product_id,total_quantity,total_revenue,product_name,category
+P009,5,685,Apple 1kg,Fruits
+P004,5,210,Bread 400g,Bakery
+P014,5,485,Orange 1kg,Fruits
+P039,5,110,Chips 100g - Pack 2,Snacks
+P049,5,685,Apple 1kg - Pack 3,Fruits
+P044,5,210,Bread 400g - Pack 3,Bakery
+P029,5,685,Apple 1kg - Pack 2,Fruits
+P034,5,485,Orange 1kg - Pack 2,Fruits
+P024,5,210,Bread 400g - Pack 2,Bakery
+P019,5,110,Chips 100g,Snacks
+P027,4,650,Shampoo  bottle - Pack 2,Personal Care
+P002,4,570,Sunflower Oil 1L,Groceries
+P012,4,510,Tea 250g,Beverages
+P007,4,650,Shampoo  bottle,Personal Care
+P017,4,490,Detergent 1kg,Household
+P047,4,650,Shampoo  bottle - Pack 3,Personal Care
+P032,4,510,Tea 250g - Pack 2,Beverages
+P037,4,490,Detergent 1kg - Pack 2,Household
+P022,4,570,Sunflower Oil 1L - Pack 2,Groceries
+P042,4,570,Sunflower Oil 1L - Pack 3,Groceries
+P040,3,265,Juice 1L - Pack 2,Beverages
+P045,3,265,Eggs 12-pack - Pack 3,Dairy
+P050,3,100,Potato 1kg - Pack 3,Vegetables
+P025,3,265,Eggs 12-pack - Pack 2,Dairy
+P030,3,100,Potato 1kg - Pack 2,Vegetables
+P020,3,265,Juice 1L,Beverages
+P005,3,265,Eggs 12-pack,Dairy
+P010,3,100,Potato 1kg,Vegetables
+P015,3,109,Tomato 1kg,Vegetables
+P035,3,109,Tomato 1kg - Pack 2,Vegetables
+P008,2,104,Wheat Flour 1kg,Groceries
+P003,2,104,Milk 1L,Dairy
+P018,2,260,Cheese 200g,Dairy
+P013,2,150,Toothpaste 150g,Personal Care
+P048,2,104,Wheat Flour 1kg - Pack 3,Groceries
+P043,2,104,Milk 1L - Pack 3,Dairy
+P038,2,260,Cheese 200g - Pack 2,Dairy
+P033,2,150,Toothpaste 150g - Pack 2,Personal Care
+P028,2,104,Wheat Flour 1kg - Pack 2,Groceries
+P023,2,104,Milk 1L - Pack 2,Dairy
+P006,1,40,Bath Soap,Personal Care
+P001,1,340,Rice 5kg,Groceries
+P016,1,115,Coffee 100g,Beverages
+P011,1,30,Biscuits 200g,Snacks
+P021,1,340,Rice 5kg - Pack 2,Groceries
+P026,1,40,Bath Soap - Pack 2,Personal Care
+P031,1,30,Biscuits 200g - Pack 2,Snacks
+P036,1,115,Coffee 100g - Pack 2,Beverages
+P041,1,340,Rice 5kg - Pack 3,Groceries
+P046,1,40,Bath Soap - Pack 3,Personal Care

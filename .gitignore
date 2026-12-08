@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+models/*.pt
+models/*.pkl
+check_models/*.pt
+check_models/*.pkl  

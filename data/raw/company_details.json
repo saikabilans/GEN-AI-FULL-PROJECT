@@ -1,0 +1,31 @@
+{
+    "company_id": "SM001",
+    "company_name": "FreshMart Supermarket",
+    "business_type": "Retail Supermarket",
+    "head_office": {
+        "address": "Anna Nagar, Chennai, Tamil Nadu, India",
+        "phone": "+91-44-4000-1234",
+        "email": "contact@freshmart.example"
+    },
+    "gst_number": "33ABCDE1234F1Z5",
+    "founded_year": 2018,
+    "total_branches": 3,
+    "branches": [
+        {
+            "branch_id": "BR001",
+            "branch_name": "FreshMart Anna Nagar",
+            "city": "Chennai"
+        },
+        {
+            "branch_id": "BR002",
+            "branch_name": "FreshMart T. Nagar",
+            "city": "Chennai"
+        },
+        {
+            "branch_id": "BR003",
+            "branch_name": "FreshMart Velachery",
+            "city": "Chennai"
+        }
+    ],
+    "note": "Fictional sample company and contact details for an educational project."
+}

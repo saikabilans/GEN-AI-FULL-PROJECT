@@ -1,0 +1,7 @@
+employee_id,employee_name,department,job_role,branch_id
+2001,Saikabilan,Sales,Cashier,BR001
+2002,Sai,Sales,Billing Executive,BR002
+2003,Ken,Inventory,Stock Associate,BR003
+2004,Deepan,Customer Service,Service Desk Executive,BR001
+2005,Deepak,Sales,Cashier,BR002
+2006,Kumar,Management,Branch Supervisor,BR003

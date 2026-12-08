@@ -1,0 +1,4 @@
+Cash Handling and Till Reconciliation
+=====================================
+
+Use the assigned till and follow the branch cash-control process. Count the opening float, record cash transactions, secure cash and reconcile at shift close. Report shortages, overages or suspected counterfeit notes to the supervisor.

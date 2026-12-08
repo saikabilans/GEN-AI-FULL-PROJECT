@@ -1,0 +1,51 @@
+product_id,product_name,category,brand,purchase_price_inr,selling_price_inr,stock_quantity,expiry_date
+P001,Rice 5kg,Groceries,DailyHarvest,280,340,25,2027-01-01
+P002,Sunflower Oil 1L,Groceries,GoldDrop,110,145,38,2027-01-10
+P003,Milk 1L,Dairy,Aavin,42,52,51,2027-01-19
+P004,Bread 400g,Bakery,FreshBake,32,45,64,2027-01-28
+P005,Eggs 12-pack,Dairy,FarmFresh,68,90,77,2027-02-06
+P006,Bath Soap,Personal Care,CleanCare,28,40,90,2027-02-15
+P007,Shampoo  bottle,Personal Care,Silky,120,165,103,2027-02-24
+P008,Wheat Flour 1kg,Groceries,DailyHarvest,38,52,116,2027-03-05
+P009,Apple 1kg,Fruits,FarmFresh,100,140,129,2027-03-14
+P010,Potato 1kg,Vegetables,FarmFresh,24,35,142,2027-03-23
+P011,Biscuits 200g,Snacks,Crispy,22,30,155,2027-04-01
+P012,Tea 250g,Beverages,MorningCup,95,130,168,2027-04-10
+P013,Toothpaste 150g,Personal Care,BrightSmile,55,75,181,2027-04-19
+P014,Orange 1kg,Fruits,FarmFresh,70,100,194,2027-04-28
+P015,Tomato 1kg,Vegetables,FarmFresh,25,38,27,2027-05-07
+P016,Coffee 100g,Beverages,MorningCup,85,115,40,2027-05-16
+P017,Detergent 1kg,Household,Sparkle,90,125,53,2027-05-25
+P018,Cheese 200g,Dairy,MilkyWay,95,130,66,2027-06-03
+P019,Chips 100g,Snacks,Crispy,18,25,79,2027-06-12
+P020,Juice 1L,Beverages,FruitSip,65,90,92,2027-06-21
+P021,Rice 5kg - Pack 2,Groceries,DailyHarvest,280,340,105,2027-06-30
+P022,Sunflower Oil 1L - Pack 2,Groceries,GoldDrop,110,145,118,2027-07-09
+P023,Milk 1L - Pack 2,Dairy,Aavin,42,52,131,2027-07-18
+P024,Bread 400g - Pack 2,Bakery,FreshBake,32,45,144,2027-07-27
+P025,Eggs 12-pack - Pack 2,Dairy,FarmFresh,68,90,157,2027-08-05
+P026,Bath Soap - Pack 2,Personal Care,CleanCare,28,40,170,2027-08-14
+P027,Shampoo  bottle - Pack 2,Personal Care,Silky,120,165,183,2027-08-23
+P028,Wheat Flour 1kg - Pack 2,Groceries,DailyHarvest,38,52,196,2027-09-01
+P029,Apple 1kg - Pack 2,Fruits,FarmFresh,100,140,29,2027-09-10
+P030,Potato 1kg - Pack 2,Vegetables,FarmFresh,24,35,42,2027-09-19
+P031,Biscuits 200g - Pack 2,Snacks,Crispy,22,30,55,2027-09-28
+P032,Tea 250g - Pack 2,Beverages,MorningCup,95,130,68,2027-10-07
+P033,Toothpaste 150g - Pack 2,Personal Care,BrightSmile,55,75,81,2027-10-16
+P034,Orange 1kg - Pack 2,Fruits,FarmFresh,70,100,94,2027-10-25
+P035,Tomato 1kg - Pack 2,Vegetables,FarmFresh,25,38,107,2027-11-03
+P036,Coffee 100g - Pack 2,Beverages,MorningCup,85,115,120,2027-11-12
+P037,Detergent 1kg - Pack 2,Household,Sparkle,90,125,133,2027-11-21
+P038,Cheese 200g - Pack 2,Dairy,MilkyWay,95,130,146,2027-11-30
+P039,Chips 100g - Pack 2,Snacks,Crispy,18,25,159,2027-12-09
+P040,Juice 1L - Pack 2,Beverages,FruitSip,65,90,172,2027-12-18
+P041,Rice 5kg - Pack 3,Groceries,DailyHarvest,280,340,185,2027-12-27
+P042,Sunflower Oil 1L - Pack 3,Groceries,GoldDrop,110,145,198,2028-01-05
+P043,Milk 1L - Pack 3,Dairy,Aavin,42,52,31,2028-01-14
+P044,Bread 400g - Pack 3,Bakery,FreshBake,32,45,44,2028-01-23
+P045,Eggs 12-pack - Pack 3,Dairy,FarmFresh,68,90,57,2028-02-01
+P046,Bath Soap - Pack 3,Personal Care,CleanCare,28,40,70,2028-02-10
+P047,Shampoo  bottle - Pack 3,Personal Care,Silky,120,165,83,2028-02-19
+P048,Wheat Flour 1kg - Pack 3,Groceries,DailyHarvest,38,52,96,2028-02-28
+P049,Apple 1kg - Pack 3,Fruits,FarmFresh,100,140,109,2028-03-08
+P050,Potato 1kg - Pack 3,Vegetables,FarmFresh,24,35,122,2028-03-17

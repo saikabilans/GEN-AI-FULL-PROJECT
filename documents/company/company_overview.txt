@@ -1,0 +1,4 @@
+Company Overview
+================
+
+FreshMart serves walk-in and online customers through three sample Chennai branches. Its project priorities are accurate billing, product availability, safe handling, clean stores and helpful customer service. Currency in sample sales data is INR.

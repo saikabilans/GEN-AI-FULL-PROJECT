@@ -1,0 +1,51 @@
+employee_id,employee_name,department,job_role,monthly_salary_inr,joining_date,experience,shift,branch_id
+2001,Saikabilan,Sales,Cashier,37173,2024-07-30,1 years,Morning,BR001
+2002,Sai,Sales,Billing Executive,37346,2024-09-05,2 years,Evening,BR002
+2003,Ken,Inventory,Stock Associate,37519,2024-10-12,3 years,General,BR003
+2004,Deepan,Customer Service,Service Desk Executive,37692,2024-11-18,4 years,Morning,BR001
+2005,Deepak,Management,Branch Supervisor,37865,2024-12-25,5 years,Evening,BR002
+2006,Kumar,Delivery,Delivery Coordinator,38038,2025-01-31,6 years,General,BR003
+2007,Arun Kumar,Management,Store Manager,38211,2025-03-09,7 years,Morning,BR001
+2008,Priya Devi,Inventory,Warehouse Assistant,38384,2025-04-15,1 years,Evening,BR002
+2009,Karthik Raj,Sales,Cashier,38557,2025-05-22,2 years,General,BR003
+2010,Meena S,Sales,Billing Executive,38730,2025-06-28,3 years,Morning,BR001
+2011,Rahul M,Inventory,Stock Associate,38903,2019-01-08,4 years,Evening,BR002
+2012,Divya R,Customer Service,Service Desk Executive,39076,2019-02-14,5 years,General,BR003
+2013,Vijay Anand,Management,Branch Supervisor,39249,2019-03-23,6 years,Morning,BR001
+2014,Anitha P,Delivery,Delivery Coordinator,39422,2019-04-29,7 years,Evening,BR002
+2015,Sanjay Kumar,Management,Store Manager,39595,2019-06-05,1 years,General,BR003
+2016,Lakshmi N,Inventory,Warehouse Assistant,39768,2019-07-12,2 years,Morning,BR001
+2017,Hari Prasad,Sales,Cashier,39941,2019-08-18,3 years,Evening,BR002
+2018,Nithya S,Sales,Billing Executive,40114,2019-09-24,4 years,General,BR003
+2019,Gokul R,Inventory,Stock Associate,40287,2019-10-31,5 years,Morning,BR001
+2020,Swetha K,Customer Service,Service Desk Executive,40460,2019-12-07,6 years,Evening,BR002
+2021,Manoj T,Management,Branch Supervisor,40633,2020-01-13,7 years,General,BR003
+2022,Keerthana V,Delivery,Delivery Coordinator,40806,2020-02-19,1 years,Morning,BR001
+2023,Praveen M,Management,Store Manager,40979,2020-03-27,2 years,Evening,BR002
+2024,Aishwarya R,Inventory,Warehouse Assistant,41152,2020-05-03,3 years,General,BR003
+2025,Dinesh B,Sales,Cashier,41325,2020-06-09,4 years,Morning,BR001
+2026,Janani P,Sales,Billing Executive,41498,2020-07-16,5 years,Evening,BR002
+2027,Surya K,Inventory,Stock Associate,41671,2020-08-22,6 years,General,BR003
+2028,Mohana S,Customer Service,Service Desk Executive,41844,2020-09-28,7 years,Morning,BR001
+2029,Ramesh G,Management,Branch Supervisor,42017,2020-11-04,1 years,Evening,BR002
+2030,Kavitha M,Delivery,Delivery Coordinator,42190,2020-12-11,2 years,General,BR003
+2031,Bala Murugan,Management,Store Manager,42363,2021-01-17,3 years,Morning,BR001
+2032,Revathi N,Inventory,Warehouse Assistant,42536,2021-02-23,4 years,Evening,BR002
+2033,Ashwin S,Sales,Cashier,42709,2021-04-01,5 years,General,BR003
+2034,Pavithra D,Sales,Billing Executive,42882,2021-05-08,6 years,Morning,BR001
+2035,Naveen R,Inventory,Stock Associate,43055,2021-06-14,7 years,Evening,BR002
+2036,Harini V,Customer Service,Service Desk Executive,43228,2021-07-21,1 years,General,BR003
+2037,Suresh P,Management,Branch Supervisor,43401,2021-08-27,2 years,Morning,BR001
+2038,Monisha K,Delivery,Delivery Coordinator,43574,2021-10-03,3 years,Evening,BR002
+2039,Ajay Kumar,Management,Store Manager,43747,2021-11-09,4 years,General,BR003
+2040,Ramya S,Inventory,Warehouse Assistant,43920,2021-12-16,5 years,Morning,BR001
+2041,Vignesh T,Sales,Cashier,44093,2022-01-22,6 years,Evening,BR002
+2042,Sandhiya R,Sales,Billing Executive,44266,2022-02-28,7 years,General,BR003
+2043,Madhan K,Inventory,Stock Associate,44439,2022-04-06,1 years,Morning,BR001
+2044,Shalini P,Customer Service,Service Desk Executive,44612,2022-05-13,2 years,Evening,BR002
+2045,Prakash N,Management,Branch Supervisor,44785,2022-06-19,3 years,General,BR003
+2046,Yamini S,Delivery,Delivery Coordinator,44958,2022-07-26,4 years,Morning,BR001
+2047,Naveena R,Management,Store Manager,45131,2022-09-01,5 years,Evening,BR002
+2048,Sathish M,Inventory,Warehouse Assistant,45304,2022-10-08,6 years,General,BR003
+2049,Bhuvana K,Sales,Cashier,45477,2022-11-14,7 years,Morning,BR001
+2050,Karthika S,Sales,Billing Executive,45650,2022-12-21,1 years,Evening,BR002

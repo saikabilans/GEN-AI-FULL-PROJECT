@@ -1,0 +1,4 @@
+Support Ticket Status Definitions
+=================================
+
+Open means received and awaiting action. In Progress means a staff member is investigating. Closed means resolved or formally concluded. Update status as work progresses and include a resolution note before closing.

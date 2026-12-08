@@ -1,0 +1,4 @@
+Discount Guidance
+=================
+
+Apply a discount only when approved and visible in the transaction record. Confirm promotion dates, eligible products and quantity limits. Discount values in the sample dataset are for demonstration and are not evidence of a real promotion.

@@ -1,0 +1,4 @@
+Monthly Operations Summary Template
+===================================
+
+Complete this report after analytics. Include net sales, transaction count, average bill value, best-selling products, branch comparison, low-stock alerts and open support tickets. Calculate all figures from the current project datasets.
